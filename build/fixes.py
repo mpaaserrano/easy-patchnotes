@@ -4,7 +4,6 @@
 
 FIX = {
 # ---------------------------------------------------------------- core / ascendancy / tree
-("player", "Azmeri Spirit possessions redone"): "Each spirit now also periodically summons a spirit animal that fights for you. <b>Owl</b>: 25% ES recharge, 30% damage, 20% as extra Cold. <b>Serpent</b>: 20% as extra Chaos, 50% poison magnitude, 30% damage. <b>Primate</b>: 30% minion damage, +23% chaos res, +3% max chaos res. <b>Bear</b>: 30% life regen, 60% stun threshold and buildup, 8% less damage taken. <b>Boar</b>: 20% as extra Physical, 50% bleed magnitude, 8% less damage taken. <b>Ox</b>: 50% reduced slow potency, 60% ailment threshold and Armour, 8% less damage taken. <b>Wolf</b>: 10% skill speed, 5% movement speed, armour break of 10% of hit damage. <b>Stag</b>: +3% max elemental res, 10% skill speed, 5% movement speed, 20% as extra Lightning. <b>Cat</b>: 60% Evasion, 30% crit chance, 10% skill speed, 5% movement speed.",
 ("asc", "Answered Call spirits"): "Each Ancestral Spirit gets a bonus: Jadecaster pins make enemies take 20% increased phys, Jade Hulk's warcry gives allies 25% surpassing aftershock chance on slams, Warhorn gives buffed allies splash on Strikes, and Spirit Turtle gives you an Endurance Charge every 6s inside its aura.",
 ("asc", "Heat of the Forge"): "The Fire Spell on Hit skill now gives socketed skills 20–400% increased damage (gem 1–20). Quality energy gain 0–15% → 0–30%.",
 ("asc", "Sorcery Ward cap"): "Barrier still absorbs elemental damage equal to 30% of your Armour + Evasion, but is now capped at 5,000 (was 32,000).",
