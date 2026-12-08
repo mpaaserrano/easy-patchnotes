@@ -22,6 +22,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import annotations as ann  # noqa: E402
 import numcolor as nums  # noqa: E402
 import ascendancies as asc  # noqa: E402
+import fixes  # noqa: E402
+import mechicons  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "patchnotes.txt"
@@ -307,9 +309,15 @@ def main():
         manifest = {k: v for k, v in manifest.items() if v}
 
     sections = []
+    used_fixes = set()
     for sec in SECTIONS:
         sid, title, nav, *_rest, kind = sec
         entries = apply_annotations(sid, parse(sec), kind)
+        for e in entries:  # fuller summaries that keep every number from the notes
+            fx = fixes.FIX.get((sid, e.get("name") or "")) or fixes.FIX.get((sid, e.get("title") or ""))
+            if fx:
+                e["s"] = fx
+                used_fixes.add((sid, e.get("name") if (sid, e.get("name")) in fixes.FIX else e.get("title")))
         for e in entries:  # attach transcribed ascendancy trees
             a = asc.ASC.get((sid, e["line"]))
             if a:
@@ -317,6 +325,29 @@ def main():
                 a["images"] = [f"img/asc/{n}" for n in a["images"] if (IMG / "asc" / f"{n}.jpg").exists()]
                 e["asc"], e["s"] = a, a["tldr"]
         sections.append({"id": sid, "title": title, "nav": nav, "intro": ann.INTRO.get(sid, ""), "entries": entries})
+
+    # icons for core-mechanics entries (downloaded once into site/img/mech-*.webp)
+    for s in sections:
+        for e in s["entries"]:
+            key = mechicons.USE.get((s["id"], e["line"]))
+            if not key:
+                continue
+            url = mechicons.ICONS[key]
+            out = IMG / f"mech-{key}{Path(url).suffix}"
+            if not out.exists() and fetch:
+                try:
+                    time.sleep(0.4)
+                    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (static patch-notes builder)"})
+                    with urllib.request.urlopen(req, timeout=20) as r:
+                        out.write_bytes(r.read())
+                except Exception as ex:
+                    print(f"  !! mech icon {key}: {ex}")
+            if out.exists():
+                e["mechimg"] = "img/" + out.name
+
+    for k in fixes.FIX:
+        if k not in used_fixes:
+            print(f"  !! fix {k} matched nothing")
 
     jobs = {}
     for s in sections:
@@ -370,6 +401,8 @@ def main():
                 e["img"], e["wiki"], e["wikiname"] = db[k]["file"], db[k]["page"], "poe2db"
             elif e.get("name") and e.get("kind"):
                 e["wiki"] = "https://www.poe2wiki.net/wiki/" + urllib.parse.quote(e["name"].replace(" ", "_"))
+            if e.get("mechimg"):
+                e["img"], e["kind"] = e.pop("mechimg"), "mech"
             for f in ("new", "noimg", "imgname", "oldname"):
                 e.pop(f, None)
 
