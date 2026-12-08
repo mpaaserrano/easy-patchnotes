@@ -21,6 +21,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import annotations as ann  # noqa: E402
 import numcolor as nums  # noqa: E402
+import ascendancies as asc  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "patchnotes.txt"
@@ -250,6 +251,53 @@ def fetch_icon(job):
     return key, None
 
 
+def poe2db_slugs(name, kind):
+    base = re.split(r",| and ", name)[0].strip()
+    base = re.sub(r"\s+Support$", "", base)
+    s = base.replace("'", "").replace("’", "").replace(" ", "_")
+    out = [s]
+    if kind == "support":
+        root = re.sub(r"_(I|II|III|IV)$", "", s)
+        out += [s + "_Support", root, root + "_Support"]
+    return list(dict.fromkeys(out))
+
+
+def fetch_poe2db(key):
+    """key is 'kind:Name'. Returns {'file','src','page'} or None. One request every ~0.7s."""
+    kind, name = key.split(":", 1)
+    ua = {"User-Agent": "Mozilla/5.0 (static patch-notes builder)"}
+    for slug in poe2db_slugs(name, kind):
+        page = "https://poe2db.tw/us/" + urllib.parse.quote(slug)
+        time.sleep(0.7)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(page, headers=ua), timeout=25) as r:
+                html = r.read().decode("utf-8", "ignore")
+        except Exception:
+            continue
+        i = html.find('class="itemboximage"')
+        m = re.search(r'<img[^>]*?src="([^"]+)"', html[i:i + 800]) if i != -1 else None
+        if not m:
+            continue
+        src = m.group(1).replace("&amp;", "&")
+        try:
+            time.sleep(0.3)
+            with urllib.request.urlopen(urllib.request.Request(src, headers=ua), timeout=25) as r:
+                ctype = r.headers.get("Content-Type", "")
+                if not ctype.startswith("image/"):
+                    continue
+                ext = {"image/webp": ".webp", "image/png": ".png", "image/jpeg": ".jpg"}.get(ctype.split(";")[0], ".png")
+                out = IMG / (slug_name(key) + ext)
+                out.write_bytes(r.read())
+                return {"file": "img/" + out.name, "src": src, "page": page}
+        except Exception:
+            continue
+    return None
+
+
+def slug_name(key):
+    return "db-" + slug(key)
+
+
 def main():
     fetch = "--no-fetch" not in sys.argv
     IMG.mkdir(parents=True, exist_ok=True)
@@ -262,6 +310,12 @@ def main():
     for sec in SECTIONS:
         sid, title, nav, *_rest, kind = sec
         entries = apply_annotations(sid, parse(sec), kind)
+        for e in entries:  # attach transcribed ascendancy trees
+            a = asc.ASC.get((sid, e["line"]))
+            if a:
+                a = dict(a)
+                a["images"] = [f"img/asc/{n}" for n in a["images"] if (IMG / "asc" / f"{n}.jpg").exists()]
+                e["asc"], e["s"] = a, a["tldr"]
         sections.append({"id": sid, "title": title, "nav": nav, "intro": ann.INTRO.get(sid, ""), "entries": entries})
 
     jobs = {}
@@ -285,12 +339,35 @@ def main():
             print(f"  still rate-limited at {e}; stopping. Re-run later to continue.")
         manifest_path.write_text(json.dumps(manifest, indent=1, sort_keys=True))
 
+    # second source: poe2db.tw, for icons the wiki doesn't have (new 1.0 content) and ascendancy skills
+    db_path = IMG / "manifest-poe2db.json"
+    db = json.loads(db_path.read_text()) if db_path.exists() else {}
+    asc_skills = [sk for s in sections for e in s["entries"] if e.get("asc")
+                  for n in e["asc"]["nodes"] for sk in n.get("skills", [])]
+    wanted = {e["imgkey"] for s in sections for e in s["entries"] if e.get("imgkey") and not manifest.get(e["imgkey"])}
+    wanted |= {f"skill:{sk['name']}" for sk in asc_skills}
+    db_jobs = sorted(k for k in wanted if k not in db)
+    if fetch and db_jobs:
+        print(f"poe2db: looking up {len(db_jobs)} icons...")
+        for i, k in enumerate(db_jobs, 1):
+            db[k] = fetch_poe2db(k)
+            if i % 25 == 0:
+                db_path.write_text(json.dumps(db, indent=1, sort_keys=True))
+                print(f"  {i}/{len(db_jobs)}  found so far: {sum(1 for x in db.values() if x)}")
+        db_path.write_text(json.dumps(db, indent=1, sort_keys=True))
+    for sk in asc_skills:
+        hit = db.get(f"skill:{sk['name']}")
+        if hit:
+            sk["img"], sk["link"] = hit["file"], hit["page"]
+
     for s in sections:
         for e in s["entries"]:
             k = e.pop("imgkey", None)
             if k and manifest.get(k):
                 e["img"] = manifest[k]["file"]
                 e["wiki"] = "https://www.poe2wiki.net/wiki/" + urllib.parse.quote(manifest[k]["src"].split(" skill icon")[0].split(" inventory icon")[0].replace(" ", "_"))
+            elif k and db.get(k):
+                e["img"], e["wiki"], e["wikiname"] = db[k]["file"], db[k]["page"], "poe2db"
             elif e.get("name") and e.get("kind"):
                 e["wiki"] = "https://www.poe2wiki.net/wiki/" + urllib.parse.quote(e["name"].replace(" ", "_"))
             for f in ("new", "noimg", "imgname", "oldname"):

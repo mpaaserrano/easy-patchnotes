@@ -44,9 +44,46 @@
   };
   const orig = (e) =>
     `<details><summary>original notes</summary><div class="orig">${e.text.map((t) => `<p>${esc(t)}</p>`).join("")}</div></details>`;
-  const wiki = (e) => (e.wiki ? `<a class="wk" href="${e.wiki}" target="_blank" rel="noopener">wiki ↗</a>` : "");
+  const wiki = (e) => (e.wiki ? `<a class="wk" href="${e.wiki}" target="_blank" rel="noopener">${e.wikiname || "wiki"} ↗</a>` : "");
 
-  const card = (e) => `
+  // ---- ascendancy trees (transcribed from the official reveal images)
+  const skillBlock = (k) => `
+    <div class="gskill">
+      <div class="gs-hd">${k.img ? `<div class="ico sm"><img src="${k.img}" alt="" loading="lazy"></div>` : `<div class="ico sm ph skill">${esc(initials(k.name))}</div>`}
+        <div><div class="gs-name">${k.link ? `<a href="${k.link}" target="_blank" rel="noopener">${esc(k.name)}</a>` : esc(k.name)}</div>
+        <div class="gs-type">${esc(k.type)}${k.tags ? ` · <span>${esc(k.tags)}</span>` : ""}</div></div></div>
+      ${k.info.length ? `<div class="gs-info">${k.info.map(esc).join(" · ")}</div>` : ""}
+      ${k.desc ? `<p class="gs-desc">${esc(k.desc)}</p>` : ""}
+      ${k.sub ? `<div class="gs-sub">${esc(k.sub)}</div>` : ""}
+      <ul class="gs-mods">${k.mods.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>
+      ${k.quality ? `<div class="gs-q">Quality: ${esc(k.quality)}</div>` : ""}
+    </div>`;
+  const ascNode = (n) => {
+    const grants = (n.skills || []).filter((k) => k.img);
+    return `<div class="anode">
+      <div class="an-hd">${grants.slice(0, 3).map((k) => `<img class="an-ico" src="${k.img}" alt="" title="${esc(k.name)}">`).join("")}<h5>${esc(n.name)}</h5></div>
+      <p class="an-s">${n.s}</p>
+      <details><summary>node text${n.skills ? " & skills" : ""}</summary><div class="orig">
+        ${n.text.map((t) => `<p class="mod">${esc(t)}</p>`).join("")}
+        ${n.choices ? `<ol class="choices">${n.choices.map((c) => `<li>${esc(c)}</li>`).join("")}</ol>` : ""}
+        ${(n.keywords || []).map((kw) => `<div class="kw"><b>${esc(kw.name)}</b>${kw.text.map((t) => `<p>${esc(t)}</p>`).join("")}</div>`).join("")}
+        ${(n.skills || []).map(skillBlock).join("")}
+      </div></details>
+    </div>`;
+  };
+  const ascCard = (e) => `
+    <article class="card entry asc noicon" data-c="new" id="e-${e.id}">
+      <div class="rc">${rating(e.r)}</div>
+      <div class="bd">
+        <div class="hd"><h4>${e.title}</h4><span class="wk">${e.asc.nodes.length} notable nodes</span></div>
+        <p class="s">${e.s}</p>
+        ${e.asc.images.length ? `<div class="asc-imgs">${e.asc.images.map((im, i) =>
+          `<a href="${im}.jpg" target="_blank" rel="noopener" title="Open full-size tree (part ${i + 1})"><img src="${im}-thumb.jpg" alt="${esc(e.asc.name)} tree part ${i + 1}" loading="lazy"><span>Full tree · part ${i + 1} ↗</span></a>`).join("")}</div>` : ""}
+        <div class="asc-nodes">${e.asc.nodes.map(ascNode).join("")}</div>
+      </div>
+    </article>`;
+
+  const card = (e) => e.asc ? ascCard(e) : `
     <article class="card entry${e.kind ? "" : " noicon"}" data-c="${cat(e.r)}" id="e-${e.id}">
       <div class="rc">${rating(e.r)}</div>
       ${e.kind ? icon(e) : ""}
@@ -155,7 +192,7 @@
   for (const s of P.sections) {
     for (const e of s.entries) {
       const el = document.getElementById("e-" + e.id);
-      const hay = [e.name, e.title && strip(e.title), e.s && strip(e.s), e.group, ...e.text].filter(Boolean).join(" ").toLowerCase();
+      const hay = [e.name, e.title && strip(e.title), e.s && strip(e.s), e.group, ...e.text, e.asc && strip(JSON.stringify(e.asc))].filter(Boolean).join(" ").toLowerCase();
       all.push({ el, c: cat(e.r), hay });
     }
   }
@@ -173,6 +210,7 @@
     });
     const filtering = filter !== "all" || terms.length;
     $("#tldr").hidden = !!filtering;
+    $(".hero").hidden = !!filtering;
     document.querySelectorAll("#side a[data-s]").forEach((a) => {
       const sec = document.getElementById(a.dataset.s);
       a.classList.toggle("dim", !!(sec && sec.hidden));

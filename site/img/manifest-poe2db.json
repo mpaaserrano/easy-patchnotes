@@ -1,0 +1,599 @@
+{
+ "skill:Arcane Parry": {
+  "file": "img/db-skill-arcane-parry.webp",
+  "page": "https://poe2db.tw/us/Arcane_Parry",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Arcane_Parry.webp"
+ },
+ "skill:Assassin's Mark": null,
+ "skill:Blade Conduit": {
+  "file": "img/db-skill-blade-conduit.webp",
+  "page": "https://poe2db.tw/us/Blade_Conduit",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Blade_Conduit.webp"
+ },
+ "skill:Blade Plunge": {
+  "file": "img/db-skill-blade-plunge.webp",
+  "page": "https://poe2db.tw/us/Blade_Plunge",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Blade_Plunge.webp"
+ },
+ "skill:Blade Vortex": {
+  "file": "img/db-skill-blade-vortex.webp",
+  "page": "https://poe2db.tw/us/Blade_Vortex",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Blade_Vortex.webp"
+ },
+ "skill:Blade of Night": {
+  "file": "img/db-skill-blade-of-night.webp",
+  "page": "https://poe2db.tw/us/Blade_of_Night",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Blade_of_Night.webp"
+ },
+ "skill:Blood Rage": {
+  "file": "img/db-skill-blood-rage.webp",
+  "page": "https://poe2db.tw/us/Blood_Rage",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Blood_Rage.webp"
+ },
+ "skill:Bloodied Blade": {
+  "file": "img/db-skill-bloodied-blade.png",
+  "page": "https://poe2db.tw/us/Bloodied_Blade",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/BloodiedBlade.png?key=6M1p4MyPAFtDmqxILZzP4Q"
+ },
+ "skill:Bloodstalker": null,
+ "skill:Cadigan's Masterwork": null,
+ "skill:Charged Slash": {
+  "file": "img/db-skill-charged-slash.webp",
+  "page": "https://poe2db.tw/us/Charged_Slash",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Charged_Slash.webp"
+ },
+ "skill:Cloak of Darkness": {
+  "file": "img/db-skill-cloak-of-darkness.webp",
+  "page": "https://poe2db.tw/us/Cloak_of_Darkness",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Cloak_of_Darkness.webp"
+ },
+ "skill:Cluster Trap": {
+  "file": "img/db-skill-cluster-trap.webp",
+  "page": "https://poe2db.tw/us/Cluster_Trap",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Cluster_Trap.webp"
+ },
+ "skill:Cobra Lash": {
+  "file": "img/db-skill-cobra-lash.webp",
+  "page": "https://poe2db.tw/us/Cobra_Lash",
+  "src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CobraLash.webp"
+ },
+ "skill:Concussive Trap": {
+  "file": "img/db-skill-concussive-trap.png",
+  "page": "https://poe2db.tw/us/Concussive_Trap",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/ConcussiveTrap.png?key=_P2YqlJsMEA6wF2QtJXMCw"
+ },
+ "skill:Contingency Plan": {
+  "file": "img/db-skill-contingency-plan.webp",
+  "page": "https://poe2db.tw/us/Contingency_Plan",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Contingency_Plan.webp"
+ },
+ "skill:Cyclone": {
+  "file": "img/db-skill-cyclone.png",
+  "page": "https://poe2db.tw/us/Cyclone",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Cyclone.png?key=X02LYR6UfbZFbF263s1eEw"
+ },
+ "skill:Dart Traps": {
+  "file": "img/db-skill-dart-traps.webp",
+  "page": "https://poe2db.tw/us/Dart_Traps",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Dart_Trap.webp"
+ },
+ "skill:Detonate": {
+  "file": "img/db-skill-detonate.webp",
+  "page": "https://poe2db.tw/us/Detonate",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Detonate.webp"
+ },
+ "skill:Duplicity": {
+  "file": "img/db-skill-duplicity.webp",
+  "page": "https://poe2db.tw/us/Duplicity",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Duplicity.webp"
+ },
+ "skill:Earthrend": {
+  "file": "img/db-skill-earthrend.webp",
+  "page": "https://poe2db.tw/us/Earthrend",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Earthrend.webp"
+ },
+ "skill:Echoing Strikes": {
+  "file": "img/db-skill-echoing-strikes.webp",
+  "page": "https://poe2db.tw/us/Echoing_Strikes",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Echoing_Strikes.webp"
+ },
+ "skill:Eclipse": {
+  "file": "img/db-skill-eclipse.webp",
+  "page": "https://poe2db.tw/us/Eclipse",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Eclipse.webp"
+ },
+ "skill:Electrocution Trap": {
+  "file": "img/db-skill-electrocution-trap.webp",
+  "page": "https://poe2db.tw/us/Electrocution_Trap",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Electrocution_Trap.webp"
+ },
+ "skill:Engage": {
+  "file": "img/db-skill-engage.webp",
+  "page": "https://poe2db.tw/us/Engage",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Engage.webp"
+ },
+ "skill:Ethereal Knives": {
+  "file": "img/db-skill-ethereal-knives.png",
+  "page": "https://poe2db.tw/us/Ethereal_Knives",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/EtherealKnives.png?key=sozdzKsdDcoSlsvdn4djPw"
+ },
+ "skill:Eviscerate": null,
+ "skill:Ezomyte Standard": {
+  "file": "img/db-skill-ezomyte-standard.webp",
+  "page": "https://poe2db.tw/us/Ezomyte_Standard",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Ezomyte_Standard.webp"
+ },
+ "skill:Fire Trap": {
+  "file": "img/db-skill-fire-trap.webp",
+  "page": "https://poe2db.tw/us/Fire_Trap",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Fire_Trap.webp"
+ },
+ "skill:Freezing Trap": {
+  "file": "img/db-skill-freezing-trap.png",
+  "page": "https://poe2db.tw/us/Freezing_Trap",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/FreezingTrap.png?key=K1y6XhE8aF4p3vfNzt3aww"
+ },
+ "skill:Gladiator's Prowess": null,
+ "skill:Grim Bargain": {
+  "file": "img/db-skill-grim-bargain.webp",
+  "page": "https://poe2db.tw/us/Grim_Bargain",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Grim_Bargain.webp"
+ },
+ "skill:Haemorrhage": {
+  "file": "img/db-skill-haemorrhage.png",
+  "page": "https://poe2db.tw/us/Haemorrhage",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Haemorrhage.png?key=yH3gnhVU50ZfUf5MmmsYSg"
+ },
+ "skill:Honourbound Blade": {
+  "file": "img/db-skill-honourbound-blade.webp",
+  "page": "https://poe2db.tw/us/Honourbound_Blade",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Honourbound_Blade.webp"
+ },
+ "skill:Ice Tipped Arrows": null,
+ "skill:Intimidate": {
+  "file": "img/db-skill-intimidate.webp",
+  "page": "https://poe2db.tw/us/Intimidate",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Intimidate.webp"
+ },
+ "skill:Into The Shadows": null,
+ "skill:Izaro's Prototype": null,
+ "skill:Jagged Edge": null,
+ "skill:Kalguuran Standard": null,
+ "skill:Karui Standard": {
+  "file": "img/db-skill-karui-standard.webp",
+  "page": "https://poe2db.tw/us/Karui_Standard",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Karui_Standard.webp"
+ },
+ "skill:Liberator's Chariot": {
+  "file": "img/db-skill-liberator-s-chariot.webp",
+  "page": "https://poe2db.tw/us/Liberators_Chariot",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Liberators_Chariot.webp"
+ },
+ "skill:Maligaro's Extraction": null,
+ "skill:Maligaro's Perfection": null,
+ "skill:Maraketh Standard": {
+  "file": "img/db-skill-maraketh-standard.webp",
+  "page": "https://poe2db.tw/us/Maraketh_Standard",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Maraketh_Standard.webp"
+ },
+ "skill:Molten Forge": {
+  "file": "img/db-skill-molten-forge.webp",
+  "page": "https://poe2db.tw/us/Molten_Forge",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Molten_Forge.webp"
+ },
+ "skill:Nightmare": {
+  "file": "img/db-skill-nightmare.webp",
+  "page": "https://poe2db.tw/us/Nightmare",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Nightmare.webp"
+ },
+ "skill:Null Trap": {
+  "file": "img/db-skill-null-trap.png",
+  "page": "https://poe2db.tw/us/Null_Trap",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/NullTrap.png?key=-774gH6mdJANi0euK89gAQ"
+ },
+ "skill:Perforate": {
+  "file": "img/db-skill-perforate.png",
+  "page": "https://poe2db.tw/us/Perforate",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Perforate.png?key=qgt3u6WKeHpWslsfZZX1jw"
+ },
+ "skill:Pestilent Volley": {
+  "file": "img/db-skill-pestilent-volley.webp",
+  "page": "https://poe2db.tw/us/Pestilent_Volley",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Pestilent_Volley.webp"
+ },
+ "skill:Poison Trap": {
+  "file": "img/db-skill-poison-trap.webp",
+  "page": "https://poe2db.tw/us/Poison_Trap",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Poison_Trap.webp"
+ },
+ "skill:Rain of Steel": {
+  "file": "img/db-skill-rain-of-steel.webp",
+  "page": "https://poe2db.tw/us/Rain_of_Steel",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Rain_of_Steel.webp"
+ },
+ "skill:Rending Dash": {
+  "file": "img/db-skill-rending-dash.webp",
+  "page": "https://poe2db.tw/us/Rending_Dash",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Rending_Dash.webp"
+ },
+ "skill:Sand Scour": {
+  "file": "img/db-skill-sand-scour.png",
+  "page": "https://poe2db.tw/us/Sand_Scour",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/SandScour.png?key=3Lt49ZzMTpjPVUE7lctfkg"
+ },
+ "skill:Sandblast": {
+  "file": "img/db-skill-sandblast.webp",
+  "page": "https://poe2db.tw/us/Sandblast",
+  "src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSandDjinnCorpseBeetles.webp"
+ },
+ "skill:Scapegoat": {
+  "file": "img/db-skill-scapegoat.webp",
+  "page": "https://poe2db.tw/us/Scapegoat",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Scapegoat.webp"
+ },
+ "skill:Scrap Collector": {
+  "file": "img/db-skill-scrap-collector.webp",
+  "page": "https://poe2db.tw/us/Scrap_Collector",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Scrap_Collector.webp"
+ },
+ "skill:Seething Metal": {
+  "file": "img/db-skill-seething-metal.webp",
+  "page": "https://poe2db.tw/us/Seething_Metal",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Seething_Metal.webp"
+ },
+ "skill:Shadow Assault": {
+  "file": "img/db-skill-shadow-assault.webp",
+  "page": "https://poe2db.tw/us/Shadow_Assault",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Shadow_Assault.webp"
+ },
+ "skill:Shadow Extraction": {
+  "file": "img/db-skill-shadow-extraction.webp",
+  "page": "https://poe2db.tw/us/Shadow_Extraction",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Shadow_Extraction.webp"
+ },
+ "skill:Shock and Awe": {
+  "file": "img/db-skill-shock-and-awe.webp",
+  "page": "https://poe2db.tw/us/Shock",
+  "src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/ConductionSupportGem.webp"
+ },
+ "skill:Shroud": {
+  "file": "img/db-skill-shroud.png",
+  "page": "https://poe2db.tw/us/Shroud",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Shroud.png?key=IIxti92c4TojueOH2SHzdw"
+ },
+ "skill:Skewer": null,
+ "skill:Slicing Winds": null,
+ "skill:Soul Extraction": null,
+ "skill:Soul Rend": null,
+ "skill:Spirits of Solerai": null,
+ "skill:Summon Squire": {
+  "file": "img/db-skill-summon-squire.webp",
+  "page": "https://poe2db.tw/us/Summon_Squire",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Summon_Squire.webp"
+ },
+ "skill:Vaal Standard": {
+  "file": "img/db-skill-vaal-standard.webp",
+  "page": "https://poe2db.tw/us/Vaal_Standard",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Vaal_Standard.webp"
+ },
+ "skill:Viper Strike": {
+  "file": "img/db-skill-viper-strike.webp",
+  "page": "https://poe2db.tw/us/Viper_Strike",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Viper_Strike.webp"
+ },
+ "skill:Viper's Bite": null,
+ "skill:Weaver's Trap": null,
+ "skill:Whirling Blades": {
+  "file": "img/db-skill-whirling-blades.webp",
+  "page": "https://poe2db.tw/us/Whirling_Blades",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Whirling_Blades.webp"
+ },
+ "skill:Whispers of the Damned": {
+  "file": "img/db-skill-whispers-of-the-damned.webp",
+  "page": "https://poe2db.tw/us/Whispers_of_the_Damned",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Whispers_of_the_Damned.webp"
+ },
+ "skill:Worldcutter": {
+  "file": "img/db-skill-worldcutter.webp",
+  "page": "https://poe2db.tw/us/Worldcutter",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Worldcutter.webp"
+ },
+ "support:Abundant Remnants I": null,
+ "support:Abundant Remnants II": null,
+ "support:Amplification": null,
+ "support:Ancestral Advantage": null,
+ "support:Ancestral Inferno": null,
+ "support:Arcane Surge": {
+  "file": "img/db-support-arcane-surge.webp",
+  "page": "https://poe2db.tw/us/Arcane_Surge",
+  "src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/ArcaneSurgeSupportGem.webp"
+ },
+ "support:Armour Demolish I and II": null,
+ "support:Armour Implosion": null,
+ "support:Atmospheric Mana": null,
+ "support:Beguiling Shades": null,
+ "support:Blade Eruption": null,
+ "support:Blood Reave": null,
+ "support:Bloodthirst": null,
+ "support:Breaking Pin": null,
+ "support:Cleaving Stance": null,
+ "support:Cold Inhibitor": null,
+ "support:Combustion": null,
+ "support:Conceal": null,
+ "support:Darktongue's Reproach": null,
+ "support:Decay": {
+  "file": "img/db-support-decay.webp",
+  "page": "https://poe2db.tw/us/Decay",
+  "src": "https://cdn.poe2db.tw/image/Art/2DArt/BuffIcons/Decay.webp"
+ },
+ "support:Defensive Stance": {
+  "file": "img/db-support-defensive-stance.webp",
+  "page": "https://poe2db.tw/us/Defensive_Stance",
+  "src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/shieldblock.webp"
+ },
+ "support:Dismember I": null,
+ "support:Dismember II": null,
+ "support:Durability II": {
+  "file": "img/db-support-durability-ii.webp",
+  "page": "https://poe2db.tw/us/Durability",
+  "src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/DurabilitySupportGem.webp"
+ },
+ "support:Electrocute": {
+  "file": "img/db-support-electrocute.webp",
+  "page": "https://poe2db.tw/us/Electrocute",
+  "src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/ElectrocuteSupportGem.webp"
+ },
+ "support:Elemental Penetration": null,
+ "support:Eroding Sands": null,
+ "support:Escalating Totems": null,
+ "support:Excision": null,
+ "support:Explosive Retreat": null,
+ "support:Fan the Flames": {
+  "file": "img/db-support-fan-the-flames.webp",
+  "page": "https://poe2db.tw/us/Fan_the_Flames",
+  "src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/SpellSuppresionNode.webp"
+ },
+ "support:Fire Inhibitor": null,
+ "support:Font of Anger": null,
+ "support:From the Icy Brink": {
+  "file": "img/db-support-from-the-icy-brink.png",
+  "page": "https://poe2db.tw/us/From_the_Icy_Brink",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/FromtheIcyBrink.png?key=5onCh0ORg834xa4MZvebSQ"
+ },
+ "support:Galvanising Blades I": null,
+ "support:Galvanising Blades II": null,
+ "support:Glorious Carnage": null,
+ "support:Gouge": null,
+ "support:Greatwolf's Bane": null,
+ "support:Grounding Rod": null,
+ "support:Growing Storm": null,
+ "support:Hexbloom": null,
+ "support:Hyrri's Draw": null,
+ "support:Imminent Doom": null,
+ "support:Impaling Blade I": null,
+ "support:Impaling Blade II": null,
+ "support:Impaling Blade III": null,
+ "support:Incision": {
+  "file": "img/db-support-incision.webp",
+  "page": "https://poe2db.tw/us/Incision",
+  "src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/IncisionSupportGem.webp"
+ },
+ "support:Infernal Empowerment": {
+  "file": "img/db-support-infernal-empowerment.png",
+  "page": "https://poe2db.tw/us/Infernal_Empowerment",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/InfernalEmpowerment.png?key=uUAmR_3Hw9Veocx7hb65jA"
+ },
+ "support:Infusion Inhibitor": null,
+ "support:Innocence's Ambition": null,
+ "support:Lightning Inhibitor": null,
+ "support:Lunar Bombardment": null,
+ "support:Lundara's Gale": null,
+ "support:Meginord's Pride": null,
+ "support:Multitrap": null,
+ "support:Ngamahu's Fire": null,
+ "support:Open Wound": null,
+ "support:Open Wound II": null,
+ "support:Overchannel": null,
+ "support:Overpowering Fury": null,
+ "support:Pinned": {
+  "file": "img/db-support-pinned.webp",
+  "page": "https://poe2db.tw/us/Pinned",
+  "src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/rainofarrows.webp"
+ },
+ "support:Planned Fuse": null,
+ "support:Prolonged Electrocution": null,
+ "support:Puppet Master I": {
+  "file": "img/db-support-puppet-master-i.webp",
+  "page": "https://poe2db.tw/us/Puppet_Master",
+  "src": "https://cdn.poe2db.tw/image/Art/2DArt/BuffIcons/Puppeteer.webp"
+ },
+ "support:Puppet Master II": {
+  "file": "img/db-support-puppet-master-ii.webp",
+  "page": "https://poe2db.tw/us/Puppet_Master",
+  "src": "https://cdn.poe2db.tw/image/Art/2DArt/BuffIcons/Puppeteer.webp"
+ },
+ "support:Quench": null,
+ "support:Reprieve": null,
+ "support:Resilient Shades I": null,
+ "support:Resilient Shades II": null,
+ "support:Sandstorm": null,
+ "support:Searing Flame III": null,
+ "support:Sevira's Devotion": null,
+ "support:Sevira's Malice": null,
+ "support:Sharpened Blades": null,
+ "support:Shattering Parry": null,
+ "support:Silas' Hunger": null,
+ "support:Sitting Duck": {
+  "file": "img/db-support-sitting-duck.webp",
+  "page": "https://poe2db.tw/us/Sitting_Duck",
+  "src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/IncreasedProjectileSpeedNode.webp"
+ },
+ "support:Skitterbots": {
+  "file": "img/db-support-skitterbots.webp",
+  "page": "https://poe2db.tw/us/Skitterbots",
+  "src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/LightningFireSkitterbots.webp"
+ },
+ "support:Solerai's Spite": null,
+ "support:Spectral Staggershot": null,
+ "support:Spectral Twinshot": null,
+ "support:Splintering Ice": null,
+ "support:Unstable Ground": null,
+ "support:Uul Netol's Embrace": null,
+ "support:Vampirism": null,
+ "support:Viridi's Lead": null,
+ "support:Volatile Shades": null,
+ "support:Volatility": {
+  "file": "img/db-support-volatility.webp",
+  "page": "https://poe2db.tw/us/Volatility",
+  "src": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/InstabilitySupportGem.webp"
+ },
+ "support:Wind Blades": null,
+ "unique:Abyssus": {
+  "file": "img/db-unique-abyssus.png",
+  "page": "https://poe2db.tw/us/Abyssus",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Abyssus.png?key=LJxWdwgizvwpJix9XFPjug"
+ },
+ "unique:Aegis Aurora": null,
+ "unique:Agnar": {
+  "file": "img/db-unique-agnar.png",
+  "page": "https://poe2db.tw/us/Agnar",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Agnar.png?key=rmaVQnoFeI3JNmkfHyVZAQ"
+ },
+ "unique:Ancestral Commander": null,
+ "unique:Ashcaller": {
+  "file": "img/db-unique-ashcaller.webp",
+  "page": "https://poe2db.tw/us/Ashcaller",
+  "src": "https://cdn.poe2db.tw/image/1.0.0/Ashwaker.webp"
+ },
+ "unique:Belmund's Bandolier": null,
+ "unique:Belmund's Bane": null,
+ "unique:Benevolence": {
+  "file": "img/db-unique-benevolence.png",
+  "page": "https://poe2db.tw/us/Benevolence",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Benevolence.png?key=lKCdPAvh5-zO6DwDGMRKzw"
+ },
+ "unique:Blue Flame Bracers": null,
+ "unique:Blue Tongue": null,
+ "unique:Bonemeld": null,
+ "unique:Conqueror's Demand": null,
+ "unique:Cradle of Blood": null,
+ "unique:Daresso's Defiance": null,
+ "unique:Death's Hand": null,
+ "unique:Doedre's Tenure": {
+  "file": "img/db-unique-doedre-s-tenure.webp",
+  "page": "https://poe2db.tw/us/Doedres_Tenure",
+  "src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/EnraptHands.webp"
+ },
+ "unique:Domhan's Despair": null,
+ "unique:Doryani's Prototype": {
+  "file": "img/db-unique-doryani-s-prototype.webp",
+  "page": "https://poe2db.tw/us/Doryanis_Prototype",
+  "src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/DoryanisPrototype.webp"
+ },
+ "unique:Dreadroar": null,
+ "unique:Duskblight": null,
+ "unique:Edge of Confluence": null,
+ "unique:Elysium": {
+  "file": "img/db-unique-elysium.png",
+  "page": "https://poe2db.tw/us/Elysium",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Elysium.png?key=j7NlC18R9guNOc1HIr_pYw"
+ },
+ "unique:Ervig's Ruin": null,
+ "unique:Everlasting Gaze": null,
+ "unique:Fellflight": null,
+ "unique:Fidelio": null,
+ "unique:Gatecrasher": null,
+ "unique:Graveturn Bell": null,
+ "unique:Greentusk": null,
+ "unique:Hand of Weeping Black": {
+  "file": "img/db-unique-hand-of-weeping-black.png",
+  "page": "https://poe2db.tw/us/Hand_of_Weeping_Black",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/HandofWeepingBlack.png?key=oxSj4w23AEJ1NRVKEnbr_A"
+ },
+ "unique:Hand of the Lords": null,
+ "unique:Hiltless": null,
+ "unique:Hinekora's Will": null,
+ "unique:Icefang's Orbit": null,
+ "unique:Iter Exilium": null,
+ "unique:Kaom's Roots": {
+  "file": "img/db-unique-kaom-s-roots.png",
+  "page": "https://poe2db.tw/us/Kaoms_Roots",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/KaomsRoots.png?key=gPb8rdF0t0SZLtfMzx5lvw"
+ },
+ "unique:Makoto": null,
+ "unique:Nighthowl": null,
+ "unique:Nightwalker": null,
+ "unique:Oro's Sacrifice": {
+  "file": "img/db-unique-oro-s-sacrifice.png",
+  "page": "https://poe2db.tw/us/Oros_Sacrifice",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/OrosSacrifice.png?key=X-r5jHXRnbKaV7zRkmFlMQ"
+ },
+ "unique:Pandemonius": null,
+ "unique:Penance": {
+  "file": "img/db-unique-penance.webp",
+  "page": "https://poe2db.tw/us/Penance",
+  "src": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PhysicalLightningBrand.webp"
+ },
+ "unique:Reach of Night": null,
+ "unique:Redflare Conduit": {
+  "file": "img/db-unique-redflare-conduit.webp",
+  "page": "https://poe2db.tw/us/Redflare_Conduit",
+  "src": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/RedflareConduit.webp"
+ },
+ "unique:Reins of the Lord": null,
+ "unique:Requiem": {
+  "file": "img/db-unique-requiem.webp",
+  "page": "https://poe2db.tw/us/Requiem",
+  "src": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/requiemchargeskillcrossbow.webp"
+ },
+ "unique:Riptide": {
+  "file": "img/db-unique-riptide.png",
+  "page": "https://poe2db.tw/us/Riptide",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Riptide.png?key=lZDVopeu9bEuX4RaSWFfBQ"
+ },
+ "unique:Sable Edge": null,
+ "unique:Screamcatcher": null,
+ "unique:Seven-League Step": null,
+ "unique:Shattered Moon": null,
+ "unique:Shiversting": null,
+ "unique:Siegebreaker": {
+  "file": "img/db-unique-siegebreaker.webp",
+  "page": "https://poe2db.tw/us/Siegebreaker",
+  "src": "https://cdn.poe2db.tw/image/art/2ditems/belts/uniques/siegebreaker.webp"
+ },
+ "unique:Solerai's Radiance": null,
+ "unique:Sorrowshroud": null,
+ "unique:Spinehail": null,
+ "unique:Stalwart Ode": null,
+ "unique:The Belly of the Beast": null,
+ "unique:The Celestial Brace": null,
+ "unique:The Flame of Hope": null,
+ "unique:The Hallowed Monarch": null,
+ "unique:The Honoured Dead": null,
+ "unique:The Leviathan": {
+  "file": "img/db-unique-the-leviathan.png",
+  "page": "https://poe2db.tw/us/The_Leviathan",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheLeviathan.png?key=IooE_3tPT8xroL-czFf03Q"
+ },
+ "unique:The River": null,
+ "unique:The Sands of Time": null,
+ "unique:The Thaumic Draw": null,
+ "unique:The Wanderer": {
+  "file": "img/db-unique-the-wanderer.png",
+  "page": "https://poe2db.tw/us/The_Wanderer",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheWanderer.png?key=XwCEr3CCQSAtFJ8utVJBYg"
+ },
+ "unique:The Watcher in the Dark": {
+  "file": "img/db-unique-the-watcher-in-the-dark.png",
+  "page": "https://poe2db.tw/us/The_Watcher_in_the_Dark",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheWatcherintheDark.png?key=WeFKsc1hTPqPH4HxPqkKkA"
+ },
+ "unique:Torchoak Step": null,
+ "unique:Vile Communion": null,
+ "unique:Windripper": {
+  "file": "img/db-unique-windripper.png",
+  "page": "https://poe2db.tw/us/Windripper",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Windripper.png?key=sZB2aiVLNjD4X_guM7o3rA"
+ },
+ "unique:Zalatl's Ire": null
+}
