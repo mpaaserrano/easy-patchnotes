@@ -232,12 +232,20 @@
 
   // scroll spy
   const links = new Map([...document.querySelectorAll("#side a[data-s]")].map((a) => [a.dataset.s, a]));
+  const side = $("#side");
+  // Keep the active link visible by scrolling the sidebar itself only.
+  // (scrollIntoView would also scroll the page, which made it jump while reading.)
+  const keepVisible = (a) => {
+    const sr = side.getBoundingClientRect(), ar = a.getBoundingClientRect();
+    if (ar.top < sr.top || ar.bottom > sr.bottom) side.scrollTop += ar.top - sr.top - side.clientHeight / 2;
+    if (ar.left < sr.left || ar.right > sr.right) side.scrollLeft += ar.left - sr.left - side.clientWidth / 2;
+  };
   const spy = new IntersectionObserver((ents) => {
     for (const en of ents) {
       if (en.isIntersecting) {
         links.forEach((a) => a.classList.remove("active"));
         const a = links.get(en.target.id);
-        if (a) { a.classList.add("active"); a.scrollIntoView({ block: "nearest" }); }
+        if (a) { a.classList.add("active"); keepVisible(a); }
       }
     }
   }, { rootMargin: "-120px 0px -70% 0px" });
