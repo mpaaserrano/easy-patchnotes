@@ -167,6 +167,8 @@ details summary:hover { color: var(--accent); }
 .rows { display: grid; grid-template-columns: repeat(auto-fill, minmax(460px, 1fr)); gap: 0 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px; }
 .row { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 8px; padding: 6px 4px; border-bottom: 1px solid #d3ddee; font-size: 13.5px; line-height: 1.6; }
 .row .rc { display: flex; justify-content: center; padding-top: 2px; }
+.row.hasico { grid-template-columns: 52px 34px minmax(0, 1fr); align-items: start; }
+.ico.sm { width: 34px; height: 34px; border-radius: 5px; font-size: 11px; }
 .row b.skill, .row b.support { color: var(--gem); }
 .row b.unique { color: var(--unique); }
 .row p { margin: 0; }

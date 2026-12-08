@@ -68,8 +68,9 @@
       if (parts[0].startsWith(pre)) parts[0] = parts[0].slice(pre.length).trim();
       lead = `<b class="${e.kind || ""}">${esc(e.name)}:</b> `;
     }
-    return `<div class="row entry" data-c="${cat(e.r)}" id="e-${e.id}"><div class="rc">${rating(e.r)}</div>
-      <div>${parts.map((t, i) => `<p>${i === 0 ? lead : ""}${t}</p>`).join("")}</div></div>`;
+    const ico = e.kind && e.name ? icon(e, "ico sm") : "";
+    return `<div class="row entry${ico ? " hasico" : ""}" data-c="${cat(e.r)}" id="e-${e.id}"><div class="rc">${rating(e.r)}</div>
+      ${ico}<div>${parts.map((t, i) => `<p>${i === 0 ? lead : ""}${t}</p>`).join("")}</div></div>`;
   };
 
   const tile = (e) =>
