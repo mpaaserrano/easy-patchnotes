@@ -1,0 +1,2210 @@
+{
+ "skill:Alchemist's Boon": {
+  "file": "img/skill-alchemist-s-boon.png",
+  "src": "Alchemist's Boon skill icon.png"
+ },
+ "skill:Ancestral Warrior Totem": {
+  "file": "img/skill-ancestral-warrior-totem.png",
+  "src": "Ancestral Warrior Totem skill icon.png"
+ },
+ "skill:Arc": {
+  "file": "img/skill-arc.png",
+  "src": "Arc skill icon.png"
+ },
+ "skill:Arcane Parry": null,
+ "skill:Archon of Chayula": {
+  "file": "img/skill-archon-of-chayula.png",
+  "src": "Archon of Chayula skill icon.png"
+ },
+ "skill:Arctic Armour": {
+  "file": "img/skill-arctic-armour.png",
+  "src": "Arctic Armour skill icon.png"
+ },
+ "skill:Armour Breaker": {
+  "file": "img/skill-armour-breaker.png",
+  "src": "Armour Breaker skill icon.png"
+ },
+ "skill:Artillery Ballista": {
+  "file": "img/skill-artillery-ballista.png",
+  "src": "Artillery Ballista skill icon.png"
+ },
+ "skill:Ball Lightning": {
+  "file": "img/skill-ball-lightning.png",
+  "src": "Ball Lightning skill icon.png"
+ },
+ "skill:Barkskin": {
+  "file": "img/skill-barkskin.png",
+  "src": "Barkskin skill icon.png"
+ },
+ "skill:Barrage": {
+  "file": "img/skill-barrage.png",
+  "src": "Barrage skill icon.png"
+ },
+ "skill:Berserk": {
+  "file": "img/skill-berserk.png",
+  "src": "Berserk skill icon.png"
+ },
+ "skill:Bind Spectre": {
+  "file": "img/skill-bind-spectre.png",
+  "src": "Bind Spectre skill icon.png"
+ },
+ "skill:Blade Conduit": null,
+ "skill:Blade Plunge": null,
+ "skill:Blade Vortex": null,
+ "skill:Blade of Night": null,
+ "skill:Bleeding Concoction": {
+  "file": "img/skill-bleeding-concoction.png",
+  "src": "Bleeding Concoction skill icon.png"
+ },
+ "skill:Blood Hunt": {
+  "file": "img/skill-blood-hunt.png",
+  "src": "Blood Hunt skill icon.png"
+ },
+ "skill:Blood Rage": null,
+ "skill:Bloodied Blade": null,
+ "skill:Bone Cage": {
+  "file": "img/skill-bone-cage.png",
+  "src": "Bone Cage skill icon.png"
+ },
+ "skill:Bone Offering": {
+  "file": "img/skill-bone-offering.png",
+  "src": "Bone Offering skill icon.png"
+ },
+ "skill:Boneshatter": {
+  "file": "img/skill-boneshatter.png",
+  "src": "Boneshatter skill icon.png"
+ },
+ "skill:Bonestorm": {
+  "file": "img/skill-bonestorm.png",
+  "src": "Bonestorm skill icon.png"
+ },
+ "skill:Briarpatch": {
+  "file": "img/skill-briarpatch.png",
+  "src": "Briarpatch skill icon.png"
+ },
+ "skill:Cast on Critical": {
+  "file": "img/skill-cast-on-critical.png",
+  "src": "Cast on Critical skill icon.png"
+ },
+ "skill:Cast on Dodge": {
+  "file": "img/skill-cast-on-dodge.png",
+  "src": "Cast on Dodge skill icon.png"
+ },
+ "skill:Cast on Elemental Ailment": {
+  "file": "img/skill-cast-on-elemental-ailment.png",
+  "src": "Cast on Elemental Ailment skill icon.png"
+ },
+ "skill:Charge Regulation": {
+  "file": "img/skill-charge-regulation.png",
+  "src": "Charge Regulation skill icon.png"
+ },
+ "skill:Charged Slash": null,
+ "skill:Charged Staff": {
+  "file": "img/skill-charged-staff.png",
+  "src": "Charged Staff skill icon.png"
+ },
+ "skill:Cloak of Darkness": null,
+ "skill:Cluster Grenade": {
+  "file": "img/skill-cluster-grenade.png",
+  "src": "Cluster Grenade skill icon.png"
+ },
+ "skill:Cluster Trap": null,
+ "skill:Cobra Lash": null,
+ "skill:Comet": {
+  "file": "img/skill-comet.png",
+  "src": "Comet skill icon.png"
+ },
+ "skill:Concussive Trap": null,
+ "skill:Conductive Runes": {
+  "file": "img/skill-conductive-runes.png",
+  "src": "Conductive Runes skill icon.png"
+ },
+ "skill:Contagion": {
+  "file": "img/skill-contagion.png",
+  "src": "Contagion skill icon.png"
+ },
+ "skill:Contingency Plan": null,
+ "skill:Convalescence": {
+  "file": "img/skill-convalescence.png",
+  "src": "Convalescence skill icon.png"
+ },
+ "skill:Cross Slash": {
+  "file": "img/skill-cross-slash.png",
+  "src": "Cross Slash skill icon.png"
+ },
+ "skill:Cull the Weak": {
+  "file": "img/skill-cull-the-weak.png",
+  "src": "Cull the Weak skill icon.png"
+ },
+ "skill:Cyclone": null,
+ "skill:Dark Effigy": {
+  "file": "img/skill-dark-effigy.png",
+  "src": "Dark Effigy skill icon.png"
+ },
+ "skill:Despair": {
+  "file": "img/skill-despair.png",
+  "src": "Despair skill icon.png"
+ },
+ "skill:Detonate": null,
+ "skill:Detonate Living": {
+  "file": "img/skill-detonate-living.png",
+  "src": "Detonate Living skill icon.png"
+ },
+ "skill:Detonating Arrow": {
+  "file": "img/skill-detonating-arrow.png",
+  "src": "Detonating Arrow skill icon.png"
+ },
+ "skill:Disengage": {
+  "file": "img/skill-disengage.png",
+  "src": "Disengage skill icon.png"
+ },
+ "skill:Duplicity": null,
+ "skill:Earthquake": {
+  "file": "img/skill-earthquake.png",
+  "src": "Earthquake skill icon.png"
+ },
+ "skill:Earthrend": null,
+ "skill:Earthshatter": {
+  "file": "img/skill-earthshatter.png",
+  "src": "Earthshatter skill icon.png"
+ },
+ "skill:Echoing Strikes": null,
+ "skill:Eclipse": null,
+ "skill:Electrocuting Arrow": {
+  "file": "img/skill-electrocuting-arrow.png",
+  "src": "Electrocuting Arrow skill icon.png"
+ },
+ "skill:Electrocution Trap": null,
+ "skill:Elemental Sundering": {
+  "file": "img/skill-elemental-sundering.png",
+  "src": "Elemental Sundering skill icon.png"
+ },
+ "skill:Elemental Weakness": {
+  "file": "img/skill-elemental-weakness.png",
+  "src": "Elemental Weakness skill icon.png"
+ },
+ "skill:Ember Fusillade": {
+  "file": "img/skill-ember-fusillade.png",
+  "src": "Ember Fusillade skill icon.png"
+ },
+ "skill:Enfeeble": {
+  "file": "img/skill-enfeeble.png",
+  "src": "Enfeeble skill icon.png"
+ },
+ "skill:Engage": null,
+ "skill:Escape Shot": {
+  "file": "img/skill-escape-shot.png",
+  "src": "Escape Shot skill icon.png"
+ },
+ "skill:Essence Drain": {
+  "file": "img/skill-essence-drain.png",
+  "src": "Essence Drain skill icon.png"
+ },
+ "skill:Ethereal Knives": null,
+ "skill:Eviscerate": null,
+ "skill:Explosive Concoction": {
+  "file": "img/skill-explosive-concoction.png",
+  "src": "Explosive Concoction skill icon.png"
+ },
+ "skill:Explosive Grenade": {
+  "file": "img/skill-explosive-grenade.png",
+  "src": "Explosive Grenade skill icon.png"
+ },
+ "skill:Explosive Shot": {
+  "file": "img/skill-explosive-shot.png",
+  "src": "Explosive Shot skill icon.png"
+ },
+ "skill:Explosive Spear": {
+  "file": "img/skill-explosive-spear.png",
+  "src": "Explosive Spear skill icon.png"
+ },
+ "skill:Eye of Winter": {
+  "file": "img/skill-eye-of-winter.png",
+  "src": "Eye of Winter skill icon.png"
+ },
+ "skill:Falling Thunder": {
+  "file": "img/skill-falling-thunder.png",
+  "src": "Falling Thunder skill icon.png"
+ },
+ "skill:Feral Invocation": {
+  "file": "img/skill-feral-invocation.png",
+  "src": "Feral Invocation skill icon.png"
+ },
+ "skill:Ferocious Roar": {
+  "file": "img/skill-ferocious-roar.png",
+  "src": "Ferocious Roar skill icon.png"
+ },
+ "skill:Fire Trap": null,
+ "skill:Fireball": {
+  "file": "img/skill-fireball.png",
+  "src": "Fireball skill icon.png"
+ },
+ "skill:Firestorm": {
+  "file": "img/skill-firestorm.png",
+  "src": "Firestorm skill icon.png"
+ },
+ "skill:Flame Breath": {
+  "file": "img/skill-flame-breath.png",
+  "src": "Flame Breath skill icon.png"
+ },
+ "skill:Flameblast": {
+  "file": "img/skill-flameblast.png",
+  "src": "Flameblast skill icon.png"
+ },
+ "skill:Flicker Strike": {
+  "file": "img/skill-flicker-strike.png",
+  "src": "Flicker Strike skill icon.png"
+ },
+ "skill:Forge Hammer": {
+  "file": "img/skill-forge-hammer.png",
+  "src": "Forge Hammer skill icon.png"
+ },
+ "skill:Fragmentation Rounds": {
+  "file": "img/skill-fragmentation-rounds.png",
+  "src": "Fragmentation Rounds skill icon.png"
+ },
+ "skill:Freezing Mark": {
+  "file": "img/skill-freezing-mark.png",
+  "src": "Freezing Mark skill icon.png"
+ },
+ "skill:Freezing Trap": null,
+ "skill:Frost Darts": {
+  "file": "img/skill-frost-darts.png",
+  "src": "Frost Darts skill icon.png"
+ },
+ "skill:Frost Wall": {
+  "file": "img/skill-frost-wall.png",
+  "src": "Frost Wall skill icon.png"
+ },
+ "skill:Frostbolt": {
+  "file": "img/skill-frostbolt.png",
+  "src": "Frostbolt skill icon.png"
+ },
+ "skill:Frostflame Nova": {
+  "file": "img/skill-frostflame-nova.png",
+  "src": "Frostflame Nova skill icon.png"
+ },
+ "skill:Frozen Locus": {
+  "file": "img/skill-frozen-locus.png",
+  "src": "Frozen Locus skill icon.png"
+ },
+ "skill:Fulminating Concoction": {
+  "file": "img/skill-fulminating-concoction.png",
+  "src": "Fulminating Concoction skill icon.png"
+ },
+ "skill:Furious Slam": {
+  "file": "img/skill-furious-slam.png",
+  "src": "Furious Slam skill icon.png"
+ },
+ "skill:Fury of the Mountain": {
+  "file": "img/skill-fury-of-the-mountain.png",
+  "src": "Fury of the Mountain skill icon.png"
+ },
+ "skill:Galvanic Field": {
+  "file": "img/skill-galvanic-field.png",
+  "src": "Galvanic Field skill icon.png"
+ },
+ "skill:Galvanic Shards": {
+  "file": "img/skill-galvanic-shards.png",
+  "src": "Galvanic Shards skill icon.png"
+ },
+ "skill:Gas Arrow": {
+  "file": "img/skill-gas-arrow.png",
+  "src": "Gas Arrow skill icon.png"
+ },
+ "skill:Gas Grenade": {
+  "file": "img/skill-gas-grenade.png",
+  "src": "Gas Grenade skill icon.png"
+ },
+ "skill:Gathering Storm": {
+  "file": "img/skill-gathering-storm.png",
+  "src": "Gathering Storm skill icon.png"
+ },
+ "skill:Glacial Bolt": {
+  "file": "img/skill-glacial-bolt.png",
+  "src": "Glacial Bolt skill icon.png"
+ },
+ "skill:Glacial Cascade": {
+  "file": "img/skill-glacial-cascade.png",
+  "src": "Glacial Cascade skill icon.png"
+ },
+ "skill:Glacial Lance": {
+  "file": "img/skill-glacial-lance.png",
+  "src": "Glacial Lance skill icon.png"
+ },
+ "skill:Gladiator's Prowess": null,
+ "skill:Grim Bargain": null,
+ "skill:Grim Pillars": {
+  "file": "img/skill-grim-pillars.png",
+  "src": "Grim Pillars skill icon.png"
+ },
+ "skill:Haemorrhage": null,
+ "skill:Hailstorm Rounds": {
+  "file": "img/skill-hailstorm-rounds.png",
+  "src": "Hailstorm Rounds skill icon.png"
+ },
+ "skill:Hammer of the Gods": {
+  "file": "img/skill-hammer-of-the-gods.png",
+  "src": "Hammer of the Gods skill icon.png"
+ },
+ "skill:Hand of Chayula": {
+  "file": "img/skill-hand-of-chayula.png",
+  "src": "Hand of Chayula skill icon.png"
+ },
+ "skill:Herald of Ash": {
+  "file": "img/skill-herald-of-ash.png",
+  "src": "Herald of Ash skill icon.png"
+ },
+ "skill:Herald of Blood": {
+  "file": "img/skill-herald-of-blood.png",
+  "src": "Herald of Blood skill icon.png"
+ },
+ "skill:Herald of Plague": {
+  "file": "img/skill-herald-of-plague.png",
+  "src": "Herald of Plague skill icon.png"
+ },
+ "skill:Hexblast": {
+  "file": "img/skill-hexblast.png",
+  "src": "Hexblast skill icon.png"
+ },
+ "skill:High Velocity Rounds": {
+  "file": "img/skill-high-velocity-rounds.png",
+  "src": "High Velocity Rounds skill icon.png"
+ },
+ "skill:Ice Nova": {
+  "file": "img/skill-ice-nova.png",
+  "src": "Ice Nova skill icon.png"
+ },
+ "skill:Ice Shards": {
+  "file": "img/skill-ice-shards.png",
+  "src": "Ice Shards skill icon.png"
+ },
+ "skill:Ice Shot": {
+  "file": "img/skill-ice-shot.png",
+  "src": "Ice Shot skill icon.png"
+ },
+ "skill:Ice Tipped Arrows": null,
+ "skill:Incendiary Shot": {
+  "file": "img/skill-incendiary-shot.png",
+  "src": "Incendiary Shot skill icon.png"
+ },
+ "skill:Incinerate": {
+  "file": "img/skill-incinerate.png",
+  "src": "Incinerate skill icon.png"
+ },
+ "skill:Infernal Cry": {
+  "file": "img/skill-infernal-cry.png",
+  "src": "Infernal Cry skill icon.png"
+ },
+ "skill:Intimidate": null,
+ "skill:Jagged Edge": null,
+ "skill:Killing Palm": {
+  "file": "img/skill-killing-palm.png",
+  "src": "Killing Palm skill icon.png"
+ },
+ "skill:Leap Slam": {
+  "file": "img/skill-leap-slam.png",
+  "src": "Leap Slam skill icon.png"
+ },
+ "skill:Leylines": {
+  "file": "img/skill-leylines.png",
+  "src": "Leylines skill icon.png"
+ },
+ "skill:Lightning Arrow": {
+  "file": "img/skill-lightning-arrow.png",
+  "src": "Lightning Arrow skill icon.png"
+ },
+ "skill:Lightning Conduit": {
+  "file": "img/skill-lightning-conduit.png",
+  "src": "Lightning Conduit skill icon.png"
+ },
+ "skill:Lightning Rod": {
+  "file": "img/skill-lightning-rod.png",
+  "src": "Lightning Rod skill icon.png"
+ },
+ "skill:Lightning Spear": {
+  "file": "img/skill-lightning-spear.png",
+  "src": "Lightning Spear skill icon.png"
+ },
+ "skill:Lightning Warp": {
+  "file": "img/skill-lightning-warp.png",
+  "src": "Lightning Warp skill icon.png"
+ },
+ "skill:Living Bomb": {
+  "file": "img/skill-living-bomb.png",
+  "src": "Living Bomb skill icon.png"
+ },
+ "skill:Lunar Assault": {
+  "file": "img/skill-lunar-assault.png",
+  "src": "Lunar Assault skill icon.png"
+ },
+ "skill:Magma Barrier": {
+  "file": "img/skill-magma-barrier.png",
+  "src": "Magma Barrier skill icon.png"
+ },
+ "skill:Mantra of Destruction": {
+  "file": "img/skill-mantra-of-destruction.png",
+  "src": "Mantra of Destruction skill icon.png"
+ },
+ "skill:Mirage Archer": {
+  "file": "img/skill-mirage-archer.png",
+  "src": "Mirage Archer skill icon.png"
+ },
+ "skill:Molten Blast": {
+  "file": "img/skill-molten-blast.png",
+  "src": "Molten Blast skill icon.png"
+ },
+ "skill:Molten Forge": null,
+ "skill:Mortar Cannon": {
+  "file": "img/skill-mortar-cannon.png",
+  "src": "Mortar Cannon skill icon.png"
+ },
+ "skill:Nightmare": null,
+ "skill:Null Trap": null,
+ "skill:Oil Barrage": {
+  "file": "img/skill-oil-barrage.png",
+  "src": "Oil Barrage skill icon.png"
+ },
+ "skill:Orb of Storms": {
+  "file": "img/skill-orb-of-storms.png",
+  "src": "Orb of Storms skill icon.png"
+ },
+ "skill:Overwhelming Presence": {
+  "file": "img/skill-overwhelming-presence.png",
+  "src": "Overwhelming Presence skill icon.png"
+ },
+ "skill:Parry": {
+  "file": "img/skill-parry.png",
+  "src": "Parry skill icon.png"
+ },
+ "skill:Perfect Strike": {
+  "file": "img/skill-perfect-strike.png",
+  "src": "Perfect Strike skill icon.png"
+ },
+ "skill:Perforate": null,
+ "skill:Pestilent Volley": null,
+ "skill:Plague Bearer": {
+  "file": "img/skill-plague-bearer.png",
+  "src": "Plague Bearer skill icon.png"
+ },
+ "skill:Plasma Blast": {
+  "file": "img/skill-plasma-blast.png",
+  "src": "Plasma Blast skill icon.png"
+ },
+ "skill:Poison Trap": null,
+ "skill:Poisonburst Arrow": {
+  "file": "img/skill-poisonburst-arrow.png",
+  "src": "Poisonburst Arrow skill icon.png"
+ },
+ "skill:Pounce": {
+  "file": "img/skill-pounce.png",
+  "src": "Pounce skill icon.png"
+ },
+ "skill:Raging Spirits": {
+  "file": "img/skill-raging-spirits.png",
+  "src": "Raging Spirits skill icon.png"
+ },
+ "skill:Rain of Arrows": {
+  "file": "img/skill-rain-of-arrows.png",
+  "src": "Rain of Arrows skill icon.png"
+ },
+ "skill:Rain of Steel": null,
+ "skill:Rake": {
+  "file": "img/skill-rake.png",
+  "src": "Rake skill icon.png"
+ },
+ "skill:Rampage": {
+  "file": "img/skill-rampage.png",
+  "src": "Rampage skill icon.png"
+ },
+ "skill:Rapid Shot": {
+  "file": "img/skill-rapid-shot.png",
+  "src": "Rapid Shot skill icon.png"
+ },
+ "skill:Ravenous Swarm": {
+  "file": "img/skill-ravenous-swarm.png",
+  "src": "Ravenous Swarm skill icon.png"
+ },
+ "skill:Refutation": {
+  "file": "img/skill-refutation.png",
+  "src": "Refutation skill icon.png"
+ },
+ "skill:Remnants of Kalguur": {
+  "file": "img/skill-remnants-of-kalguur.png",
+  "src": "Remnants of Kalguur skill icon.png"
+ },
+ "skill:Rending Dash": null,
+ "skill:Repulsion": {
+  "file": "img/skill-repulsion.png",
+  "src": "Repulsion skill icon.png"
+ },
+ "skill:Rolling Magma": {
+  "file": "img/skill-rolling-magma.png",
+  "src": "Rolling Magma skill icon.png"
+ },
+ "skill:Rolling Slam": {
+  "file": "img/skill-rolling-slam.png",
+  "src": "Rolling Slam skill icon.png"
+ },
+ "skill:Sand Scour": null,
+ "skill:Sandblast": null,
+ "skill:Scrap Collector": null,
+ "skill:Seething Metal": null,
+ "skill:Shadow Assault": null,
+ "skill:Shadow Extraction": null,
+ "skill:Shattering Concoction": {
+  "file": "img/skill-shattering-concoction.png",
+  "src": "Shattering Concoction skill icon.png"
+ },
+ "skill:Shield Wall": {
+  "file": "img/skill-shield-wall.png",
+  "src": "Shield Wall skill icon.png"
+ },
+ "skill:Shock and Awe": null,
+ "skill:Shockburst Rounds": {
+  "file": "img/skill-shockburst-rounds.png",
+  "src": "Shockburst Rounds skill icon.png"
+ },
+ "skill:Shockchain Arrow": {
+  "file": "img/skill-shockchain-arrow.png",
+  "src": "Shockchain Arrow skill icon.png"
+ },
+ "skill:Shockwave Totem": {
+  "file": "img/skill-shockwave-totem.png",
+  "src": "Shockwave Totem skill icon.png"
+ },
+ "skill:Shroud": null,
+ "skill:Siege Ballista": {
+  "file": "img/skill-siege-ballista.png",
+  "src": "Siege Ballista skill icon.png"
+ },
+ "skill:Sigil of Power": {
+  "file": "img/skill-sigil-of-power.png",
+  "src": "Sigil of Power skill icon.png"
+ },
+ "skill:Siphoning Strike": {
+  "file": "img/skill-siphoning-strike.png",
+  "src": "Siphoning Strike skill icon.png"
+ },
+ "skill:Skeletal Arsonist": {
+  "file": "img/skill-skeletal-arsonist.png",
+  "src": "Skeletal Arsonist skill icon.png"
+ },
+ "skill:Skeletal Brute": {
+  "file": "img/skill-skeletal-brute.png",
+  "src": "Skeletal Brute skill icon.png"
+ },
+ "skill:Skeletal Cleric": {
+  "file": "img/skill-skeletal-cleric.png",
+  "src": "Skeletal Cleric skill icon.png"
+ },
+ "skill:Skeletal Frost Mage": {
+  "file": "img/skill-skeletal-frost-mage.png",
+  "src": "Skeletal Frost Mage skill icon.png"
+ },
+ "skill:Skeletal Reaver": {
+  "file": "img/skill-skeletal-reaver.png",
+  "src": "Skeletal Reaver skill icon.png"
+ },
+ "skill:Skeletal Sniper": {
+  "file": "img/skill-skeletal-sniper.png",
+  "src": "Skeletal Sniper skill icon.png"
+ },
+ "skill:Skeletal Storm Mage": {
+  "file": "img/skill-skeletal-storm-mage.png",
+  "src": "Skeletal Storm Mage skill icon.png"
+ },
+ "skill:Skewer": null,
+ "skill:Skyfall": {
+  "file": "img/skill-skyfall.png",
+  "src": "Skyfall skill icon.png"
+ },
+ "skill:Slicing Winds": null,
+ "skill:Snap": {
+  "file": "img/skill-snap.png",
+  "src": "Snap skill icon.png"
+ },
+ "skill:Snipe": {
+  "file": "img/skill-snipe.png",
+  "src": "Snipe skill icon.png"
+ },
+ "skill:Sniper's Mark": {
+  "file": "img/skill-sniper-s-mark.png",
+  "src": "Sniper's Mark skill icon.png"
+ },
+ "skill:Soul Extraction": null,
+ "skill:Soul Rend": null,
+ "skill:Spark": {
+  "file": "img/skill-spark.png",
+  "src": "Spark skill icon.png"
+ },
+ "skill:Spear of Solaris": {
+  "file": "img/skill-spear-of-solaris.png",
+  "src": "Spear of Solaris skill icon.png"
+ },
+ "skill:Spearfield": {
+  "file": "img/skill-spearfield.png",
+  "src": "Spearfield skill icon.png"
+ },
+ "skill:Spell Totem": {
+  "file": "img/skill-spell-totem.png",
+  "src": "Spell Totem skill icon.png"
+ },
+ "skill:Spiral Volley": {
+  "file": "img/skill-spiral-volley.png",
+  "src": "Spiral Volley skill icon.png"
+ },
+ "skill:Spirits of Solerai": null,
+ "skill:Stampede": {
+  "file": "img/skill-stampede.png",
+  "src": "Stampede skill icon.png"
+ },
+ "skill:Storm Lance": {
+  "file": "img/skill-storm-lance.png",
+  "src": "Storm Lance skill icon.png"
+ },
+ "skill:Storm Wave": {
+  "file": "img/skill-storm-wave.png",
+  "src": "Storm Wave skill icon.png"
+ },
+ "skill:Stormblast Bolts": {
+  "file": "img/skill-stormblast-bolts.png",
+  "src": "Stormblast Bolts skill icon.png"
+ },
+ "skill:Stormcaller Arrow": {
+  "file": "img/skill-stormcaller-arrow.png",
+  "src": "Stormcaller Arrow skill icon.png"
+ },
+ "skill:Sunder": {
+  "file": "img/skill-sunder.png",
+  "src": "Sunder skill icon.png"
+ },
+ "skill:Supercharged Slam": {
+  "file": "img/skill-supercharged-slam.png",
+  "src": "Supercharged Slam skill icon.png"
+ },
+ "skill:Tempest Bell": {
+  "file": "img/skill-tempest-bell.png",
+  "src": "Tempest Bell skill icon.png"
+ },
+ "skill:Tempest Flurry": {
+  "file": "img/skill-tempest-flurry.png",
+  "src": "Tempest Flurry skill icon.png"
+ },
+ "skill:Temporal Chains": {
+  "file": "img/skill-temporal-chains.png",
+  "src": "Temporal Chains skill icon.png"
+ },
+ "skill:Thrashing Vines": {
+  "file": "img/skill-thrashing-vines.png",
+  "src": "Thrashing Vines skill icon.png"
+ },
+ "skill:Thunderous Leap": {
+  "file": "img/skill-thunderous-leap.png",
+  "src": "Thunderous Leap skill icon.png"
+ },
+ "skill:Thunderstorm": {
+  "file": "img/skill-thunderstorm.png",
+  "src": "Thunderstorm skill icon.png"
+ },
+ "skill:Tornado": {
+  "file": "img/skill-tornado.png",
+  "src": "Tornado skill icon.png"
+ },
+ "skill:Toxic Domain": {
+  "file": "img/skill-toxic-domain.png",
+  "src": "Toxic Domain skill icon.png"
+ },
+ "skill:Toxic Growth": {
+  "file": "img/skill-toxic-growth.png",
+  "src": "Toxic Growth skill icon.png"
+ },
+ "skill:Trail of Caltrops": {
+  "file": "img/skill-trail-of-caltrops.png",
+  "src": "Trail of Caltrops skill icon.png"
+ },
+ "skill:Twister": {
+  "file": "img/skill-twister.png",
+  "src": "Twister skill icon.png"
+ },
+ "skill:Unearth": {
+  "file": "img/skill-unearth.png",
+  "src": "Unearth skill icon.png"
+ },
+ "skill:Vaulting Impact": {
+  "file": "img/skill-vaulting-impact.png",
+  "src": "Vaulting Impact skill icon.png"
+ },
+ "skill:Vine Arrow": {
+  "file": "img/skill-vine-arrow.png",
+  "src": "Vine Arrow skill icon.png"
+ },
+ "skill:Viper Strike": null,
+ "skill:Viper's Bite": null,
+ "skill:Volcanic Fissure": {
+  "file": "img/skill-volcanic-fissure.png",
+  "src": "Volcanic Fissure skill icon.png"
+ },
+ "skill:Volcano": {
+  "file": "img/skill-volcano.png",
+  "src": "Volcano skill icon.png"
+ },
+ "skill:Voltaic Mark": {
+  "file": "img/skill-voltaic-mark.png",
+  "src": "Voltaic Mark skill icon.png"
+ },
+ "skill:Vulnerability": {
+  "file": "img/skill-vulnerability.png",
+  "src": "Vulnerability skill icon.png"
+ },
+ "skill:Walking Calamity": {
+  "file": "img/skill-walking-calamity.png",
+  "src": "Walking Calamity skill icon.png"
+ },
+ "skill:Wave of Frost": {
+  "file": "img/skill-wave-of-frost.png",
+  "src": "Wave of Frost skill icon.png"
+ },
+ "skill:Weaver's Trap": null,
+ "skill:Whirling Assault": {
+  "file": "img/skill-whirling-assault.png",
+  "src": "Whirling Assault skill icon.png"
+ },
+ "skill:Whirling Blades": null,
+ "skill:Whirling Slash": {
+  "file": "img/skill-whirling-slash.png",
+  "src": "Whirling Slash skill icon.png"
+ },
+ "skill:Whirlwind Lance": {
+  "file": "img/skill-whirlwind-lance.png",
+  "src": "Whirlwind Lance skill icon.png"
+ },
+ "skill:Whispers of the Damned": null,
+ "skill:Wind Blast": {
+  "file": "img/skill-wind-blast.png",
+  "src": "Wind Blast skill icon.png"
+ },
+ "skill:Wind Dancer": {
+  "file": "img/skill-wind-dancer.png",
+  "src": "Wind Dancer skill icon.png"
+ },
+ "skill:Wind Serpent's Fury": {
+  "file": "img/skill-wind-serpent-s-fury.png",
+  "src": "Wind Serpent's Fury skill icon.png"
+ },
+ "skill:Wing Blast": {
+  "file": "img/skill-wing-blast.png",
+  "src": "Wing Blast skill icon.png"
+ },
+ "skill:Worldcutter": null,
+ "support:Abundant Remnants I": null,
+ "support:Abundant Remnants II": null,
+ "support:Accelerated Growth I": {
+  "file": "img/support-accelerated-growth-i.png",
+  "src": "Accelerated Growth I inventory icon.png"
+ },
+ "support:Accelerated Growth II": {
+  "file": "img/support-accelerated-growth-ii.png",
+  "src": "Accelerated Growth I inventory icon.png"
+ },
+ "support:Acrimony": {
+  "file": "img/support-acrimony.png",
+  "src": "Acrimony inventory icon.png"
+ },
+ "support:Adhesive Grenades I": {
+  "file": "img/support-adhesive-grenades-i.png",
+  "src": "Adhesive Grenades I inventory icon.png"
+ },
+ "support:Adhesive Grenades II": {
+  "file": "img/support-adhesive-grenades-ii.png",
+  "src": "Adhesive Grenades I inventory icon.png"
+ },
+ "support:Admixture": {
+  "file": "img/support-admixture.png",
+  "src": "Admixture inventory icon.png"
+ },
+ "support:Ailith's Chimes": {
+  "file": "img/support-ailith-s-chimes.png",
+  "src": "Ailith's Chimes inventory icon.png"
+ },
+ "support:Alignment I, II, and III": {
+  "file": "img/support-alignment-i-ii-and-iii.png",
+  "src": "Alignment I inventory icon.png"
+ },
+ "support:Amanamu's Tithe": {
+  "file": "img/support-amanamu-s-tithe.png",
+  "src": "Amanamu's Tithe inventory icon.png"
+ },
+ "support:Ambush": {
+  "file": "img/support-ambush.png",
+  "src": "Ambush inventory icon.png"
+ },
+ "support:Ammo Conservation III": {
+  "file": "img/support-ammo-conservation-iii.png",
+  "src": "Ammo Conservation I inventory icon.png"
+ },
+ "support:Amplification": null,
+ "support:Ancestral Advantage": null,
+ "support:Ancestral Inferno": null,
+ "support:Arbiter's Reach": {
+  "file": "img/support-arbiter-s-reach.png",
+  "src": "Arbiter's Reach inventory icon.png"
+ },
+ "support:Arcane Surge": null,
+ "support:Armour Break I, II, III": {
+  "file": "img/support-armour-break-i-ii-iii.png",
+  "src": "Armour Break I inventory icon.png"
+ },
+ "support:Armour Demolish I and II": null,
+ "support:Armour Explosion": {
+  "file": "img/support-armour-explosion.png",
+  "src": "Armour Explosion inventory icon.png"
+ },
+ "support:Armour Implosion": null,
+ "support:Astral Projection": {
+  "file": "img/support-astral-projection.png",
+  "src": "Astral Projection inventory icon.png"
+ },
+ "support:Atmospheric Mana": null,
+ "support:Atziri's Allure": {
+  "file": "img/support-atziri-s-allure.png",
+  "src": "Atziri's Allure inventory icon.png"
+ },
+ "support:Barbs III": {
+  "file": "img/support-barbs-iii.png",
+  "src": "Barbs I inventory icon.png"
+ },
+ "support:Battershout": {
+  "file": "img/support-battershout.png",
+  "src": "Battershout inventory icon.png"
+ },
+ "support:Beguiling Shades": null,
+ "support:Behead I": {
+  "file": "img/support-behead-i.png",
+  "src": "Behead I inventory icon.png"
+ },
+ "support:Bhatair's Vengeance": {
+  "file": "img/support-bhatair-s-vengeance.png",
+  "src": "Bhatair's Vengeance inventory icon.png"
+ },
+ "support:Bidding III": {
+  "file": "img/support-bidding-iii.png",
+  "src": "Bidding I inventory icon.png"
+ },
+ "support:Biting Frost I": {
+  "file": "img/support-biting-frost-i.png",
+  "src": "Biting Frost I inventory icon.png"
+ },
+ "support:Biting Frost II": {
+  "file": "img/support-biting-frost-ii.png",
+  "src": "Biting Frost I inventory icon.png"
+ },
+ "support:Blade Eruption": null,
+ "support:Bleed I, II, III, and IV": {
+  "file": "img/support-bleed-i-ii-iii-and-iv.png",
+  "src": "Bleed I inventory icon.png"
+ },
+ "support:Blind I": {
+  "file": "img/support-blind-i.png",
+  "src": "Blind I inventory icon.png"
+ },
+ "support:Blind II": {
+  "file": "img/support-blind-ii.png",
+  "src": "Blind I inventory icon.png"
+ },
+ "support:Blindside": {
+  "file": "img/support-blindside.png",
+  "src": "Blindside inventory icon.png"
+ },
+ "support:Blood Reave": null,
+ "support:Bloodthirst": null,
+ "support:Bounty": {
+  "file": "img/support-bounty.png",
+  "src": "Bounty I inventory icon.png"
+ },
+ "support:Bounty II": {
+  "file": "img/support-bounty-ii.png",
+  "src": "Bounty I inventory icon.png"
+ },
+ "support:Brambleslam": {
+  "file": "img/support-brambleslam.png",
+  "src": "Brambleslam inventory icon.png"
+ },
+ "support:Branching Fissures": {
+  "file": "img/support-branching-fissures.png",
+  "src": "Branching Fissures I inventory icon.png"
+ },
+ "support:Break Endurance": {
+  "file": "img/support-break-endurance.png",
+  "src": "Break Endurance inventory icon.png"
+ },
+ "support:Break Posture": {
+  "file": "img/support-break-posture.png",
+  "src": "Break Posture inventory icon.png"
+ },
+ "support:Breaking Pin": null,
+ "support:Brittle Armour": {
+  "file": "img/support-brittle-armour.png",
+  "src": "Brittle Armour inventory icon.png"
+ },
+ "support:Brutality I": {
+  "file": "img/support-brutality-i.png",
+  "src": "Brutality I inventory icon.png"
+ },
+ "support:Brutality II": {
+  "file": "img/support-brutality-ii.png",
+  "src": "Brutality I inventory icon.png"
+ },
+ "support:Brutality III": {
+  "file": "img/support-brutality-iii.png",
+  "src": "Brutality I inventory icon.png"
+ },
+ "support:Brutus' Brain": {
+  "file": "img/support-brutus-brain.png",
+  "src": "Brutus' Brain inventory icon.png"
+ },
+ "support:Caltrops": {
+  "file": "img/support-caltrops.png",
+  "src": "Caltrops inventory icon.png"
+ },
+ "support:Catalysing Elements": {
+  "file": "img/support-catalysing-elements.png",
+  "src": "Catalysing Elements inventory icon.png"
+ },
+ "support:Catha's Brilliance": {
+  "file": "img/support-catha-s-brilliance.png",
+  "src": "Catha's Brilliance inventory icon.png"
+ },
+ "support:Catharsis": {
+  "file": "img/support-catharsis.png",
+  "src": "Catharsis inventory icon.png"
+ },
+ "support:Chain I, Chain II and Chain III": {
+  "file": "img/support-chain-i-chain-ii-and-chain-iii.png",
+  "src": "Chain I inventory icon.png"
+ },
+ "support:Chaos Attunement": {
+  "file": "img/support-chaos-attunement.png",
+  "src": "Chaos Attunement inventory icon.png"
+ },
+ "support:Cleaving Stance": null,
+ "support:Cold Exposure": {
+  "file": "img/support-cold-exposure.png",
+  "src": "Cold Exposure inventory icon.png"
+ },
+ "support:Cold Inhibitor": null,
+ "support:Cold Penetration": {
+  "file": "img/support-cold-penetration.png",
+  "src": "Cold Penetration inventory icon.png"
+ },
+ "support:Combo Finisher I": {
+  "file": "img/support-combo-finisher-i.png",
+  "src": "Combo Finisher I inventory icon.png"
+ },
+ "support:Combo Finisher II": {
+  "file": "img/support-combo-finisher-ii.png",
+  "src": "Combo Finisher I inventory icon.png"
+ },
+ "support:Combustion": null,
+ "support:Commiserate": {
+  "file": "img/support-commiserate.png",
+  "src": "Commiserate inventory icon.png"
+ },
+ "support:Conceal": null,
+ "support:Controlled Destruction": {
+  "file": "img/support-controlled-destruction.png",
+  "src": "Controlled Destruction inventory icon.png"
+ },
+ "support:Cooldown Recovery I": {
+  "file": "img/support-cooldown-recovery-i.png",
+  "src": "Cooldown Recovery I inventory icon.png"
+ },
+ "support:Cooldown Recovery II": {
+  "file": "img/support-cooldown-recovery-ii.png",
+  "src": "Cooldown Recovery I inventory icon.png"
+ },
+ "support:Corrosion": {
+  "file": "img/support-corrosion.png",
+  "src": "Corrosion inventory icon.png"
+ },
+ "support:Corrupting Cry": {
+  "file": "img/support-corrupting-cry.png",
+  "src": "Corrupting Cry I inventory icon.png"
+ },
+ "support:Crackling Barrier": {
+  "file": "img/support-crackling-barrier.png",
+  "src": "Crackling Barrier inventory icon.png"
+ },
+ "support:Crater": {
+  "file": "img/support-crater.png",
+  "src": "Crater inventory icon.png"
+ },
+ "support:Crazed Minions": {
+  "file": "img/support-crazed-minions.png",
+  "src": "Crazed Minions inventory icon.png"
+ },
+ "support:Creeping Chill": {
+  "file": "img/support-creeping-chill.png",
+  "src": "Creeping Chill inventory icon.png"
+ },
+ "support:Crescendo II": {
+  "file": "img/support-crescendo-ii.png",
+  "src": "Crescendo I inventory icon.png"
+ },
+ "support:Crescendo III": {
+  "file": "img/support-crescendo-iii.png",
+  "src": "Crescendo I inventory icon.png"
+ },
+ "support:Culmination I and II": {
+  "file": "img/support-culmination-i-and-ii.png",
+  "src": "Culmination I inventory icon.png"
+ },
+ "support:Darktongue's Reproach": null,
+ "support:Deadly Resolve": {
+  "file": "img/support-deadly-resolve.png",
+  "src": "Deadly Resolve inventory icon.png"
+ },
+ "support:Decay": null,
+ "support:Decaying Hex": {
+  "file": "img/support-decaying-hex.png",
+  "src": "Decaying Hex inventory icon.png"
+ },
+ "support:Defensive Stance": null,
+ "support:Delayed Reaction": {
+  "file": "img/support-delayed-reaction.png",
+  "src": "Delayed Reaction inventory icon.png"
+ },
+ "support:Derange": {
+  "file": "img/support-derange.png",
+  "src": "Derange inventory icon.png"
+ },
+ "support:Dismember I": null,
+ "support:Dismember II": null,
+ "support:Double Barrel I and II": {
+  "file": "img/support-double-barrel-i-and-ii.png",
+  "src": "Double Barrel I inventory icon.png"
+ },
+ "support:Double Barrel III": {
+  "file": "img/support-double-barrel-iii.png",
+  "src": "Double Barrel I inventory icon.png"
+ },
+ "support:Dreamer's Knell": {
+  "file": "img/support-dreamer-s-knell.png",
+  "src": "Dreamer's Knell inventory icon.png"
+ },
+ "support:Durability II": null,
+ "support:Electrocute": null,
+ "support:Elemental Armament III": {
+  "file": "img/support-elemental-armament-iii.png",
+  "src": "Elemental Armament I inventory icon.png"
+ },
+ "support:Elemental Discharge": {
+  "file": "img/support-elemental-discharge.png",
+  "src": "Elemental Discharge inventory icon.png"
+ },
+ "support:Elemental Penetration": null,
+ "support:Embitter": {
+  "file": "img/support-embitter.png",
+  "src": "Embitter inventory icon.png"
+ },
+ "support:Empowered Sparks I": {
+  "file": "img/support-empowered-sparks-i.png",
+  "src": "Empowered Sparks I inventory icon.png"
+ },
+ "support:Empowered Sparks II": {
+  "file": "img/support-empowered-sparks-ii.png",
+  "src": "Empowered Sparks I inventory icon.png"
+ },
+ "support:Enduring Impact I": {
+  "file": "img/support-enduring-impact-i.png",
+  "src": "Enduring Impact I inventory icon.png"
+ },
+ "support:Enduring Impact II": {
+  "file": "img/support-enduring-impact-ii.png",
+  "src": "Enduring Impact I inventory icon.png"
+ },
+ "support:Eonyr's Thunder": {
+  "file": "img/support-eonyr-s-thunder.png",
+  "src": "Eonyr's Thunder inventory icon.png"
+ },
+ "support:Eroding Sands": null,
+ "support:Escalating Totems": null,
+ "support:Eternal Flame I": {
+  "file": "img/support-eternal-flame-i.png",
+  "src": "Eternal Flame I inventory icon.png"
+ },
+ "support:Eternal Flame III": {
+  "file": "img/support-eternal-flame-iii.png",
+  "src": "Eternal Flame I inventory icon.png"
+ },
+ "support:Excise": {
+  "file": "img/support-excise.png",
+  "src": "Excise inventory icon.png"
+ },
+ "support:Excision": null,
+ "support:Execrate": {
+  "file": "img/support-execrate.png",
+  "src": "Execrate inventory icon.png"
+ },
+ "support:Expanse": {
+  "file": "img/support-expanse.png",
+  "src": "Expanse inventory icon.png"
+ },
+ "support:Exploit Weakness": {
+  "file": "img/support-exploit-weakness.png",
+  "src": "Exploit Weakness inventory icon.png"
+ },
+ "support:Explosive Retreat": null,
+ "support:Fan the Flames": null,
+ "support:Feeding Frenzy II": {
+  "file": "img/support-feeding-frenzy-ii.png",
+  "src": "Feeding Frenzy I inventory icon.png"
+ },
+ "support:Fire Inhibitor": null,
+ "support:Fire Penetration": {
+  "file": "img/support-fire-penetration.png",
+  "src": "Fire Penetration I inventory icon.png"
+ },
+ "support:Fire Penetration II": {
+  "file": "img/support-fire-penetration-ii.png",
+  "src": "Fire Penetration I inventory icon.png"
+ },
+ "support:Fist of War III": {
+  "file": "img/support-fist-of-war-iii.png",
+  "src": "Fist of War I inventory icon.png"
+ },
+ "support:Font of Anger": null,
+ "support:Fortress II": {
+  "file": "img/support-fortress-ii.png",
+  "src": "Fortress I inventory icon.png"
+ },
+ "support:Frenzied Riposte": {
+  "file": "img/support-frenzied-riposte.png",
+  "src": "Frenzied Riposte inventory icon.png"
+ },
+ "support:Fresh Clip I": {
+  "file": "img/support-fresh-clip-i.png",
+  "src": "Fresh Clip I inventory icon.png"
+ },
+ "support:Fresh Clip II": {
+  "file": "img/support-fresh-clip-ii.png",
+  "src": "Fresh Clip I inventory icon.png"
+ },
+ "support:From the Icy Brink": null,
+ "support:Frostfire": {
+  "file": "img/support-frostfire.png",
+  "src": "Frostfire inventory icon.png"
+ },
+ "support:Frozen Spite": {
+  "file": "img/support-frozen-spite.png",
+  "src": "Frozen Spite inventory icon.png"
+ },
+ "support:Galvanising Blades I": null,
+ "support:Galvanising Blades II": null,
+ "support:Gambleshot": {
+  "file": "img/support-gambleshot.png",
+  "src": "Gambleshot inventory icon.png"
+ },
+ "support:Garukhan's Resolve": {
+  "file": "img/support-garukhan-s-resolve.png",
+  "src": "Garukhan's Resolve inventory icon.png"
+ },
+ "support:Glorious Carnage": null,
+ "support:Gouge": null,
+ "support:Greatwolf's Bane": null,
+ "support:Grounding Rod": null,
+ "support:Growing Storm": null,
+ "support:Haemocrystals": {
+  "file": "img/support-haemocrystals.png",
+  "src": "Haemocrystals inventory icon.png"
+ },
+ "support:Harmonic Remnants I": {
+  "file": "img/support-harmonic-remnants-i.png",
+  "src": "Harmonic Remnants I inventory icon.png"
+ },
+ "support:Harmonic Remnants II": {
+  "file": "img/support-harmonic-remnants-ii.png",
+  "src": "Harmonic Remnants I inventory icon.png"
+ },
+ "support:Heightened Charges": {
+  "file": "img/support-heightened-charges.png",
+  "src": "Heightened Charges inventory icon.png"
+ },
+ "support:Heightened Curse": {
+  "file": "img/support-heightened-curse.png",
+  "src": "Heightened Curse inventory icon.png"
+ },
+ "support:Hexbloom": null,
+ "support:Holy Descent": {
+  "file": "img/support-holy-descent.png",
+  "src": "Holy Descent inventory icon.png"
+ },
+ "support:Hyrri's Draw": null,
+ "support:Ice Bite I": {
+  "file": "img/support-ice-bite-i.png",
+  "src": "Ice Bite I inventory icon.png"
+ },
+ "support:Ice Bite II": {
+  "file": "img/support-ice-bite-ii.png",
+  "src": "Ice Bite I inventory icon.png"
+ },
+ "support:Ignite I": {
+  "file": "img/support-ignite-i.png",
+  "src": "Ignite I inventory icon.png"
+ },
+ "support:Ignite II": {
+  "file": "img/support-ignite-ii.png",
+  "src": "Ignite I inventory icon.png"
+ },
+ "support:Ignite III": {
+  "file": "img/support-ignite-iii.png",
+  "src": "Ignite I inventory icon.png"
+ },
+ "support:Imminent Doom": null,
+ "support:Impaling Blade I": null,
+ "support:Impaling Blade II": null,
+ "support:Impaling Blade III": null,
+ "support:Impending Doom": {
+  "file": "img/support-impending-doom.png",
+  "src": "Impending Doom inventory icon.png"
+ },
+ "support:Incision": null,
+ "support:Inexorable Critical I": {
+  "file": "img/support-inexorable-critical-i.png",
+  "src": "Inexorable Critical I inventory icon.png"
+ },
+ "support:Inexorable Critical II": {
+  "file": "img/support-inexorable-critical-ii.png",
+  "src": "Inexorable Critical I inventory icon.png"
+ },
+ "support:Infernal Empowerment": null,
+ "support:Infusion Inhibitor": null,
+ "support:Inhibitor": {
+  "file": "img/support-inhibitor.png",
+  "src": "Inhibitor inventory icon.png"
+ },
+ "support:Innervate": {
+  "file": "img/support-innervate.png",
+  "src": "Innervate inventory icon.png"
+ },
+ "support:Innocence's Ambition": null,
+ "support:Jagged Ground I": {
+  "file": "img/support-jagged-ground-i.png",
+  "src": "Jagged Ground I inventory icon.png"
+ },
+ "support:Jagged Ground II": {
+  "file": "img/support-jagged-ground-ii.png",
+  "src": "Jagged Ground I inventory icon.png"
+ },
+ "support:Lightning Inhibitor": null,
+ "support:Lightning Penetration": {
+  "file": "img/support-lightning-penetration.png",
+  "src": "Lightning Penetration inventory icon.png"
+ },
+ "support:Long Fuse I and II": {
+  "file": "img/support-long-fuse-i-and-ii.png",
+  "src": "Long Fuse I inventory icon.png"
+ },
+ "support:Lunar Bombardment": null,
+ "support:Lundara's Gale": null,
+ "support:Mana Flare": {
+  "file": "img/support-mana-flare.png",
+  "src": "Mana Flare inventory icon.png"
+ },
+ "support:Mark for Death": {
+  "file": "img/support-mark-for-death.png",
+  "src": "Mark for Death I inventory icon.png"
+ },
+ "support:Mark for Death II": {
+  "file": "img/support-mark-for-death-ii.png",
+  "src": "Mark for Death I inventory icon.png"
+ },
+ "support:Medved's Felling": {
+  "file": "img/support-medved-s-felling.png",
+  "src": "Medved's Felling inventory icon.png"
+ },
+ "support:Meginord's Pride": null,
+ "support:Morgana's Tempest": {
+  "file": "img/support-morgana-s-tempest.png",
+  "src": "Morgana's Tempest inventory icon.png"
+ },
+ "support:Multitrap": null,
+ "support:Muster": {
+  "file": "img/support-muster.png",
+  "src": "Muster inventory icon.png"
+ },
+ "support:Mysticism I": {
+  "file": "img/support-mysticism-i.png",
+  "src": "Mysticism I inventory icon.png"
+ },
+ "support:Mysticism II": {
+  "file": "img/support-mysticism-ii.png",
+  "src": "Mysticism I inventory icon.png"
+ },
+ "support:Ngamahu's Fire": null,
+ "support:Nova Projectiles II": {
+  "file": "img/support-nova-projectiles-ii.png",
+  "src": "Nova Projectiles I inventory icon.png"
+ },
+ "support:Olroth's Conviction": {
+  "file": "img/support-olroth-s-conviction.png",
+  "src": "Olroth's Conviction inventory icon.png"
+ },
+ "support:Open Wound": null,
+ "support:Open Wound II": null,
+ "support:Overchannel": null,
+ "support:Overcharge": {
+  "file": "img/support-overcharge.png",
+  "src": "Overcharge inventory icon.png"
+ },
+ "support:Overpowering Fury": null,
+ "support:Overreach": {
+  "file": "img/support-overreach.png",
+  "src": "Overreach inventory icon.png"
+ },
+ "support:Perfection": {
+  "file": "img/support-perfection.png",
+  "src": "Perfection inventory icon.png"
+ },
+ "support:Persistent Ground I": {
+  "file": "img/support-persistent-ground-i.png",
+  "src": "Persistent Ground I inventory icon.png"
+ },
+ "support:Persistent Ground II": {
+  "file": "img/support-persistent-ground-ii.png",
+  "src": "Persistent Ground I inventory icon.png"
+ },
+ "support:Persistent Ground III": {
+  "file": "img/support-persistent-ground-iii.png",
+  "src": "Persistent Ground I inventory icon.png"
+ },
+ "support:Pin I": {
+  "file": "img/support-pin-i.png",
+  "src": "Pin I inventory icon.png"
+ },
+ "support:Pin II": {
+  "file": "img/support-pin-ii.png",
+  "src": "Pin I inventory icon.png"
+ },
+ "support:Pin III": {
+  "file": "img/support-pin-iii.png",
+  "src": "Pin I inventory icon.png"
+ },
+ "support:Pinned": null,
+ "support:Pinpoint Critical": {
+  "file": "img/support-pinpoint-critical.png",
+  "src": "Pinpoint Critical inventory icon.png"
+ },
+ "support:Planned Fuse": null,
+ "support:Poison I, II, and III": {
+  "file": "img/support-poison-i-ii-and-iii.png",
+  "src": "Poison I inventory icon.png"
+ },
+ "support:Poison Spores": {
+  "file": "img/support-poison-spores.png",
+  "src": "Poison Spores inventory icon.png"
+ },
+ "support:Potent Exposure": {
+  "file": "img/support-potent-exposure.png",
+  "src": "Potent Exposure inventory icon.png"
+ },
+ "support:Practical Magic I": {
+  "file": "img/support-practical-magic-i.png",
+  "src": "Practical Magic I inventory icon.png"
+ },
+ "support:Practical Magic II": {
+  "file": "img/support-practical-magic-ii.png",
+  "src": "Practical Magic I inventory icon.png"
+ },
+ "support:Practiced Combo": {
+  "file": "img/support-practiced-combo.png",
+  "src": "Practiced Combo inventory icon.png"
+ },
+ "support:Profanity II": {
+  "file": "img/support-profanity-ii.png",
+  "src": "Profanity I inventory icon.png"
+ },
+ "support:Projectile Acceleration I": {
+  "file": "img/support-projectile-acceleration-i.png",
+  "src": "Projectile Acceleration I inventory icon.png"
+ },
+ "support:Projectile Acceleration II": {
+  "file": "img/support-projectile-acceleration-ii.png",
+  "src": "Projectile Acceleration I inventory icon.png"
+ },
+ "support:Projectile Acceleration III": {
+  "file": "img/support-projectile-acceleration-iii.png",
+  "src": "Projectile Acceleration I inventory icon.png"
+ },
+ "support:Projectile Deceleration I": {
+  "file": "img/support-projectile-deceleration-i.png",
+  "src": "Projectile Deceleration I inventory icon.png"
+ },
+ "support:Projectile Deceleration II": {
+  "file": "img/support-projectile-deceleration-ii.png",
+  "src": "Projectile Deceleration I inventory icon.png"
+ },
+ "support:Prolonged Electrocution": null,
+ "support:Punch Through": {
+  "file": "img/support-punch-through.png",
+  "src": "Punch Through inventory icon.png"
+ },
+ "support:Puppet Master I": null,
+ "support:Puppet Master II": null,
+ "support:Pursuit III": {
+  "file": "img/support-pursuit-iii.png",
+  "src": "Pursuit I inventory icon.png"
+ },
+ "support:Quench": null,
+ "support:Raging Cry": {
+  "file": "img/support-raging-cry.png",
+  "src": "Raging Cry inventory icon.png"
+ },
+ "support:Rakiata's Flow": {
+  "file": "img/support-rakiata-s-flow.png",
+  "src": "Rakiata's Flow inventory icon.png"
+ },
+ "support:Rapid Attacks II": {
+  "file": "img/support-rapid-attacks-ii.png",
+  "src": "Rapid Attacks I inventory icon.png"
+ },
+ "support:Rapid Attacks III": {
+  "file": "img/support-rapid-attacks-iii.png",
+  "src": "Rapid Attacks I inventory icon.png"
+ },
+ "support:Ratha's Assault": {
+  "file": "img/support-ratha-s-assault.png",
+  "src": "Ratha's Assault inventory icon.png"
+ },
+ "support:Rearm I": {
+  "file": "img/support-rearm-i.png",
+  "src": "Rearm I inventory icon.png"
+ },
+ "support:Rearm II": {
+  "file": "img/support-rearm-ii.png",
+  "src": "Rearm I inventory icon.png"
+ },
+ "support:Refraction III": {
+  "file": "img/support-refraction-iii.png",
+  "src": "Refraction I inventory icon.png"
+ },
+ "support:Reinforced Totems I and II": {
+  "file": "img/support-reinforced-totems-i-and-ii.png",
+  "src": "Reinforced Totems I inventory icon.png"
+ },
+ "support:Remnant Potency I": {
+  "file": "img/support-remnant-potency-i.png",
+  "src": "Remnant Potency I inventory icon.png"
+ },
+ "support:Remnant Potency II": {
+  "file": "img/support-remnant-potency-ii.png",
+  "src": "Remnant Potency I inventory icon.png"
+ },
+ "support:Remnant Potency III": {
+  "file": "img/support-remnant-potency-iii.png",
+  "src": "Remnant Potency I inventory icon.png"
+ },
+ "support:Rending Apex": {
+  "file": "img/support-rending-apex.png",
+  "src": "Rending Apex inventory icon.png"
+ },
+ "support:Reprieve": null,
+ "support:Resilient Shades I": null,
+ "support:Resilient Shades II": null,
+ "support:Retaliate I": {
+  "file": "img/support-retaliate-i.png",
+  "src": "Retaliate I inventory icon.png"
+ },
+ "support:Retaliate II": {
+  "file": "img/support-retaliate-ii.png",
+  "src": "Retaliate I inventory icon.png"
+ },
+ "support:Retreat III": {
+  "file": "img/support-retreat-iii.png",
+  "src": "Retreat I inventory icon.png"
+ },
+ "support:Ricochet I": {
+  "file": "img/support-ricochet-i.png",
+  "src": "Ricochet I inventory icon.png"
+ },
+ "support:Ricochet II": {
+  "file": "img/support-ricochet-ii.png",
+  "src": "Ricochet I inventory icon.png"
+ },
+ "support:Rip": {
+  "file": "img/support-rip.png",
+  "src": "Rip inventory icon.png"
+ },
+ "support:Rising Tempest": {
+  "file": "img/support-rising-tempest.png",
+  "src": "Rising Tempest inventory icon.png"
+ },
+ "support:Sandstorm": null,
+ "support:Searing Flame I": {
+  "file": "img/support-searing-flame-i.png",
+  "src": "Searing Flame I inventory icon.png"
+ },
+ "support:Searing Flame II": {
+  "file": "img/support-searing-flame-ii.png",
+  "src": "Searing Flame I inventory icon.png"
+ },
+ "support:Searing Flame III": null,
+ "support:Second Wind I, II, and III": {
+  "file": "img/support-second-wind-i-ii-and-iii.png",
+  "src": "Second Wind I inventory icon.png"
+ },
+ "support:Selfless Remnants": {
+  "file": "img/support-selfless-remnants.png",
+  "src": "Selfless Remnants inventory icon.png"
+ },
+ "support:Sevira's Devotion": null,
+ "support:Sevira's Malice": null,
+ "support:Sharpened Blades": null,
+ "support:Shattering Parry": null,
+ "support:Silas' Hunger": null,
+ "support:Sitting Duck": null,
+ "support:Skitterbots": null,
+ "support:Skittering Stone I": {
+  "file": "img/support-skittering-stone-i.png",
+  "src": "Skittering Stone I inventory icon.png"
+ },
+ "support:Skittering Stone II": {
+  "file": "img/support-skittering-stone-ii.png",
+  "src": "Skittering Stone I inventory icon.png"
+ },
+ "support:Solerai's Spite": null,
+ "support:Spectral Staggershot": null,
+ "support:Spectral Twinshot": null,
+ "support:Spectral Volley": {
+  "file": "img/support-spectral-volley.png",
+  "src": "Spectral Volley inventory icon.png"
+ },
+ "support:Splinter Totem I": {
+  "file": "img/support-splinter-totem-i.png",
+  "src": "Splinter Totem I inventory icon.png"
+ },
+ "support:Splinter Totem II": {
+  "file": "img/support-splinter-totem-ii.png",
+  "src": "Splinter Totem I inventory icon.png"
+ },
+ "support:Splintering Ice": null,
+ "support:Stoicism I": {
+  "file": "img/support-stoicism-i.png",
+  "src": "Stoicism I inventory icon.png"
+ },
+ "support:Stoicism II": {
+  "file": "img/support-stoicism-ii.png",
+  "src": "Stoicism I inventory icon.png"
+ },
+ "support:Stomping Ground": {
+  "file": "img/support-stomping-ground.png",
+  "src": "Stomping Ground inventory icon.png"
+ },
+ "support:Stormfire": {
+  "file": "img/support-stormfire.png",
+  "src": "Stormfire inventory icon.png"
+ },
+ "support:Streamlined Rounds": {
+  "file": "img/support-streamlined-rounds.png",
+  "src": "Streamlined Rounds inventory icon.png"
+ },
+ "support:Stun III": {
+  "file": "img/support-stun-iii.png",
+  "src": "Stun I inventory icon.png"
+ },
+ "support:Styrn's Mountain": {
+  "file": "img/support-styrn-s-mountain.png",
+  "src": "Styrn's Mountain inventory icon.png"
+ },
+ "support:Supercritical": {
+  "file": "img/support-supercritical.png",
+  "src": "Supercritical inventory icon.png"
+ },
+ "support:Swift Affliction I and II": {
+  "file": "img/support-swift-affliction-i-and-ii.png",
+  "src": "Swift Affliction I inventory icon.png"
+ },
+ "support:Swift Affliction III": {
+  "file": "img/support-swift-affliction-iii.png",
+  "src": "Swift Affliction I inventory icon.png"
+ },
+ "support:Syzygy": {
+  "file": "img/support-syzygy.png",
+  "src": "Syzygy inventory icon.png"
+ },
+ "support:Tasalio's Rhythm": {
+  "file": "img/support-tasalio-s-rhythm.png",
+  "src": "Tasalio's Rhythm inventory icon.png"
+ },
+ "support:Tectonic Slams": {
+  "file": "img/support-tectonic-slams.png",
+  "src": "Tectonic Slams inventory icon.png"
+ },
+ "support:Thrill of the Kill": {
+  "file": "img/support-thrill-of-the-kill.png",
+  "src": "Thrill of the Kill I inventory icon.png"
+ },
+ "support:Thrill of the Kill II": {
+  "file": "img/support-thrill-of-the-kill-ii.png",
+  "src": "Thrill of the Kill I inventory icon.png"
+ },
+ "support:Tireless": {
+  "file": "img/support-tireless.png",
+  "src": "Tireless inventory icon.png"
+ },
+ "support:Uhtred's Constellation": {
+  "file": "img/support-uhtred-s-constellation.png",
+  "src": "Uhtred's Constellation inventory icon.png"
+ },
+ "support:Uhtred's Rite": {
+  "file": "img/support-uhtred-s-rite.png",
+  "src": "Uhtred's Rite inventory icon.png"
+ },
+ "support:Unstable Ground": null,
+ "support:Upheaval II": {
+  "file": "img/support-upheaval-ii.png",
+  "src": "Upheaval I inventory icon.png"
+ },
+ "support:Upwelling I and II": {
+  "file": "img/support-upwelling-i-and-ii.png",
+  "src": "Upwelling I inventory icon.png"
+ },
+ "support:Urgent Totems III": {
+  "file": "img/support-urgent-totems-iii.png",
+  "src": "Urgent Totems I inventory icon.png"
+ },
+ "support:Uul Netol's Embrace": null,
+ "support:Vampirism": null,
+ "support:Vanguard I": {
+  "file": "img/support-vanguard-i.png",
+  "src": "Vanguard I inventory icon.png"
+ },
+ "support:Vanguard II": {
+  "file": "img/support-vanguard-ii.png",
+  "src": "Vanguard I inventory icon.png"
+ },
+ "support:Viridi's Lead": null,
+ "support:Volatile Shades": null,
+ "support:Volatility": null,
+ "support:Volcanic Eruption": {
+  "file": "img/support-volcanic-eruption.png",
+  "src": "Volcanic Eruption inventory icon.png"
+ },
+ "support:Volt": {
+  "file": "img/support-volt.png",
+  "src": "Volt inventory icon.png"
+ },
+ "support:Vorana's Siege": {
+  "file": "img/support-vorana-s-siege.png",
+  "src": "Vorana's Siege inventory icon.png"
+ },
+ "support:Wardbound Minions": {
+  "file": "img/support-wardbound-minions.png",
+  "src": "Wardbound Minions inventory icon.png"
+ },
+ "support:Wind Blades": null,
+ "support:Window of Opportunity II": {
+  "file": "img/support-window-of-opportunity-ii.png",
+  "src": "Window of Opportunity I inventory icon.png"
+ },
+ "support:Withering Touch": {
+  "file": "img/support-withering-touch.png",
+  "src": "Withering Touch inventory icon.png"
+ },
+ "support:Xibaqua's Rending": {
+  "file": "img/support-xibaqua-s-rending.png",
+  "src": "Xibaqua's Rending inventory icon.png"
+ },
+ "unique:Ab Aeterno": {
+  "file": "img/unique-ab-aeterno.png",
+  "src": "Ab Aeterno inventory icon.png"
+ },
+ "unique:Abyssus": null,
+ "unique:Adonia's Ego": {
+  "file": "img/unique-adonia-s-ego.png",
+  "src": "Adonia's Ego inventory icon.png"
+ },
+ "unique:Aegis Aurora": null,
+ "unique:Aerisvane's Wings": {
+  "file": "img/unique-aerisvane-s-wings.png",
+  "src": "Aerisvane's Wings inventory icon.png"
+ },
+ "unique:Agnar": null,
+ "unique:Alpha's Howl": {
+  "file": "img/unique-alpha-s-howl.png",
+  "src": "Alpha's Howl inventory icon.png"
+ },
+ "unique:Ancestral Commander": null,
+ "unique:Apron of Emiran": {
+  "file": "img/unique-apron-of-emiran.png",
+  "src": "Apron of Emiran inventory icon.png"
+ },
+ "unique:Arakaali's Gift": {
+  "file": "img/unique-arakaali-s-gift.png",
+  "src": "Arakaali's Gift inventory icon.png"
+ },
+ "unique:Ashcaller": null,
+ "unique:Ashrend": {
+  "file": "img/unique-ashrend.png",
+  "src": "Ashrend inventory icon.png"
+ },
+ "unique:Atziri's Acuity": {
+  "file": "img/unique-atziri-s-acuity.png",
+  "src": "Atziri's Acuity inventory icon.png"
+ },
+ "unique:Atziri's Contempt": {
+  "file": "img/unique-atziri-s-contempt.png",
+  "src": "Atziri's Contempt inventory icon.png"
+ },
+ "unique:Atziri's Rule": {
+  "file": "img/unique-atziri-s-rule.png",
+  "src": "Atziri's Rule inventory icon.png"
+ },
+ "unique:Beetlebite": {
+  "file": "img/unique-beetlebite.png",
+  "src": "Beetlebite inventory icon.png"
+ },
+ "unique:Belmund's Bandolier": null,
+ "unique:Belmund's Bane": null,
+ "unique:Benevolence": null,
+ "unique:Birth of Fury": {
+  "file": "img/unique-birth-of-fury.png",
+  "src": "Birth of Fury inventory icon.png"
+ },
+ "unique:Blackflame": {
+  "file": "img/unique-blackflame.png",
+  "src": "Blackflame inventory icon.png"
+ },
+ "unique:Blood Price": {
+  "file": "img/unique-blood-price.png",
+  "src": "Blood Price inventory icon.png"
+ },
+ "unique:Bloodbarrier": {
+  "file": "img/unique-bloodbarrier.png",
+  "src": "Bloodbarrier inventory icon.png"
+ },
+ "unique:Blue Flame Bracers": null,
+ "unique:Blue Tongue": null,
+ "unique:Bonemeld": null,
+ "unique:Briskwrap": {
+  "file": "img/unique-briskwrap.png",
+  "src": "Briskwrap inventory icon.png"
+ },
+ "unique:Bristleboar": {
+  "file": "img/unique-bristleboar.png",
+  "src": "Bristleboar inventory icon.png"
+ },
+ "unique:Byrnabas": {
+  "file": "img/unique-byrnabas.png",
+  "src": "Byrnabas inventory icon.png"
+ },
+ "unique:Cadiro's Gambit": {
+  "file": "img/unique-cadiro-s-gambit.png",
+  "src": "Cadiro's Gambit inventory icon.png"
+ },
+ "unique:Candlemaker": {
+  "file": "img/unique-candlemaker.png",
+  "src": "Candlemaker inventory icon.png"
+ },
+ "unique:Carnage Heart": {
+  "file": "img/unique-carnage-heart.png",
+  "src": "Carnage Heart inventory icon.png"
+ },
+ "unique:Conqueror's Demand": null,
+ "unique:Corona of the Red Sun": {
+  "file": "img/unique-corona-of-the-red-sun.png",
+  "src": "Corona of the Red Sun inventory icon.png"
+ },
+ "unique:Coward's Legacy": {
+  "file": "img/unique-coward-s-legacy.png",
+  "src": "Coward's Legacy inventory icon.png"
+ },
+ "unique:Cradle of Blood": null,
+ "unique:Daresso's Defiance": null,
+ "unique:Death's Hand": null,
+ "unique:Deathblow": {
+  "file": "img/unique-deathblow.png",
+  "src": "Deathblow inventory icon.png"
+ },
+ "unique:Decree of Loyalty": {
+  "file": "img/unique-decree-of-loyalty.png",
+  "src": "Decree of Loyalty inventory icon.png"
+ },
+ "unique:Doedre's Tenure": null,
+ "unique:Domhan's Despair": null,
+ "unique:Doryani's Prototype": null,
+ "unique:Dreadroar": null,
+ "unique:Duskblight": null,
+ "unique:Dustbloom": {
+  "file": "img/unique-dustbloom.png",
+  "src": "Dustbloom inventory icon.png"
+ },
+ "unique:Edge of Confluence": null,
+ "unique:Edyrn's Tusks": {
+  "file": "img/unique-edyrn-s-tusks.png",
+  "src": "Edyrn's Tusks inventory icon.png"
+ },
+ "unique:Elysium": null,
+ "unique:Empire's Grasp": {
+  "file": "img/unique-empire-s-grasp.png",
+  "src": "Empire's Grasp inventory icon.png"
+ },
+ "unique:Enfolding Dawn": {
+  "file": "img/unique-enfolding-dawn.png",
+  "src": "Enfolding Dawn inventory icon.png"
+ },
+ "unique:Ervig's Ruin": null,
+ "unique:Everlasting Gaze": null,
+ "unique:Ezomyte Peak": {
+  "file": "img/unique-ezomyte-peak.png",
+  "src": "Ezomyte Peak inventory icon.png"
+ },
+ "unique:Fellflight": null,
+ "unique:Fidelio": null,
+ "unique:Forgotten Warden": {
+  "file": "img/unique-forgotten-warden.png",
+  "src": "Forgotten Warden inventory icon.png"
+ },
+ "unique:Foxshade": {
+  "file": "img/unique-foxshade.png",
+  "src": "Foxshade inventory icon.png"
+ },
+ "unique:Fury of the King": {
+  "file": "img/unique-fury-of-the-king.png",
+  "src": "Fury of the King inventory icon.png"
+ },
+ "unique:Gatecrasher": null,
+ "unique:Gloomform": {
+  "file": "img/unique-gloomform.png",
+  "src": "Gloomform inventory icon.png"
+ },
+ "unique:Glowswarm": {
+  "file": "img/unique-glowswarm.png",
+  "src": "Glowswarm inventory icon.png"
+ },
+ "unique:Graveturn Bell": null,
+ "unique:Greentusk": null,
+ "unique:Guiding Palm of the Eye": {
+  "file": "img/unique-guiding-palm-of-the-eye.png",
+  "src": "Guiding Palm of the Eye inventory icon.png"
+ },
+ "unique:Guiding Palm of the Heart": {
+  "file": "img/unique-guiding-palm-of-the-heart.png",
+  "src": "Guiding Palm of the Heart inventory icon.png"
+ },
+ "unique:Guiding Palm of the Mind": {
+  "file": "img/unique-guiding-palm-of-the-mind.png",
+  "src": "Guiding Palm of the Mind inventory icon.png"
+ },
+ "unique:Hand of Weeping Black": null,
+ "unique:Hand of the Lords": null,
+ "unique:Headhunter": {
+  "file": "img/unique-headhunter.png",
+  "src": "Headhunter inventory icon.png"
+ },
+ "unique:Hiltless": null,
+ "unique:Hinekora's Sight": {
+  "file": "img/unique-hinekora-s-sight.png",
+  "src": "Hinekora's Sight inventory icon.png"
+ },
+ "unique:Hinekora's Will": null,
+ "unique:Icefang's Orbit": null,
+ "unique:Icetomb": {
+  "file": "img/unique-icetomb.png",
+  "src": "Icetomb inventory icon.png"
+ },
+ "unique:Idle Hands": {
+  "file": "img/unique-idle-hands.png",
+  "src": "Idle Hands inventory icon.png"
+ },
+ "unique:Igniferis": {
+  "file": "img/unique-igniferis.png",
+  "src": "Igniferis inventory icon.png"
+ },
+ "unique:Immaculate Adherence": {
+  "file": "img/unique-immaculate-adherence.png",
+  "src": "Immaculate Adherence inventory icon.png"
+ },
+ "unique:Infernoclasp": {
+  "file": "img/unique-infernoclasp.png",
+  "src": "Infernoclasp inventory icon.png"
+ },
+ "unique:Irongrasp": {
+  "file": "img/unique-irongrasp.png",
+  "src": "Irongrasp inventory icon.png"
+ },
+ "unique:Iter Exilium": null,
+ "unique:Kaom's Roots": null,
+ "unique:Keelhaul": {
+  "file": "img/unique-keelhaul.png",
+  "src": "Keelhaul inventory icon.png"
+ },
+ "unique:Keeper of the Arc": {
+  "file": "img/unique-keeper-of-the-arc.png",
+  "src": "Keeper of the Arc inventory icon.png"
+ },
+ "unique:Killjoy": {
+  "file": "img/unique-killjoy.png",
+  "src": "Killjoy inventory icon.png"
+ },
+ "unique:Kingsguard": {
+  "file": "img/unique-kingsguard.png",
+  "src": "Kingsguard inventory icon.png"
+ },
+ "unique:Legionstride": {
+  "file": "img/unique-legionstride.png",
+  "src": "Legionstride inventory icon.png"
+ },
+ "unique:Lifesprig": {
+  "file": "img/unique-lifesprig.png",
+  "src": "Lifesprig inventory icon.png"
+ },
+ "unique:Ligurium Talisman": {
+  "file": "img/unique-ligurium-talisman.png",
+  "src": "Ligurium Talisman inventory icon.png"
+ },
+ "unique:Liminal Coil": {
+  "file": "img/unique-liminal-coil.png",
+  "src": "Liminal Coil inventory icon.png"
+ },
+ "unique:Makoto": null,
+ "unique:Meginord's Girdle": {
+  "file": "img/unique-meginord-s-girdle.png",
+  "src": "Meginord's Girdle inventory icon.png"
+ },
+ "unique:Melting Maelstrom": {
+  "file": "img/unique-melting-maelstrom.png",
+  "src": "Melting Maelstrom inventory icon.png"
+ },
+ "unique:Midnight Braid": {
+  "file": "img/unique-midnight-braid.png",
+  "src": "Midnight Braid inventory icon.png"
+ },
+ "unique:Myris Uxor": {
+  "file": "img/unique-myris-uxor.png",
+  "src": "Myris Uxor inventory icon.png"
+ },
+ "unique:Nebuloch": {
+  "file": "img/unique-nebuloch.png",
+  "src": "Nebuloch inventory icon.png"
+ },
+ "unique:Nightfall": {
+  "file": "img/unique-nightfall.png",
+  "src": "Nightfall inventory icon.png"
+ },
+ "unique:Nighthowl": null,
+ "unique:Nightscale": {
+  "file": "img/unique-nightscale.png",
+  "src": "Nightscale inventory icon.png"
+ },
+ "unique:Nightwalker": null,
+ "unique:Obern's Bastion": {
+  "file": "img/unique-obern-s-bastion.png",
+  "src": "Obern's Bastion inventory icon.png"
+ },
+ "unique:Olroth's Resolve": {
+  "file": "img/unique-olroth-s-resolve.png",
+  "src": "Olroth's Resolve inventory icon.png"
+ },
+ "unique:Oro's Sacrifice": null,
+ "unique:Palm of the Dreamer": {
+  "file": "img/unique-palm-of-the-dreamer.png",
+  "src": "Palm of the Dreamer inventory icon.png"
+ },
+ "unique:Pandemonius": null,
+ "unique:Penance": null,
+ "unique:Powertread": {
+  "file": "img/unique-powertread.png",
+  "src": "Powertread inventory icon.png"
+ },
+ "unique:Pragmatism": {
+  "file": "img/unique-pragmatism.png",
+  "src": "Pragmatism inventory icon.png"
+ },
+ "unique:Quatl's Molt": {
+  "file": "img/unique-quatl-s-molt.png",
+  "src": "Quatl's Molt inventory icon.png"
+ },
+ "unique:Radiant Grief": {
+  "file": "img/unique-radiant-grief.png",
+  "src": "Radiant Grief inventory icon.png"
+ },
+ "unique:Rathpith Globe": {
+  "file": "img/unique-rathpith-globe.png",
+  "src": "Rathpith Globe inventory icon.png"
+ },
+ "unique:Reach of Night": null,
+ "unique:Redbeak": {
+  "file": "img/unique-redbeak.png",
+  "src": "Redbeak inventory icon.png"
+ },
+ "unique:Redemption": {
+  "file": "img/unique-redemption.png",
+  "src": "Redemption inventory icon.png"
+ },
+ "unique:Redflare Conduit": null,
+ "unique:Reins of the Lord": null,
+ "unique:Requiem": null,
+ "unique:Revered Resin": {
+  "file": "img/unique-revered-resin.png",
+  "src": "Revered Resin inventory icon.png"
+ },
+ "unique:Reverie": {
+  "file": "img/unique-reverie.png",
+  "src": "Reverie inventory icon.png"
+ },
+ "unique:Riptide": null,
+ "unique:Rondel of Fragility": {
+  "file": "img/unique-rondel-of-fragility.png",
+  "src": "Rondel of Fragility inventory icon.png"
+ },
+ "unique:Runeseeker's Call": {
+  "file": "img/unique-runeseeker-s-call.png",
+  "src": "Runeseeker's Call inventory icon.png"
+ },
+ "unique:Ryslatha's Coil": {
+  "file": "img/unique-ryslatha-s-coil.png",
+  "src": "Ryslatha's Coil inventory icon.png"
+ },
+ "unique:Sable Edge": null,
+ "unique:Sacred Flame": {
+  "file": "img/unique-sacred-flame.png",
+  "src": "Sacred Flame inventory icon.png"
+ },
+ "unique:Screamcatcher": null,
+ "unique:Seed of Cataclysm": {
+  "file": "img/unique-seed-of-cataclysm.png",
+  "src": "Seed of Cataclysm inventory icon.png"
+ },
+ "unique:Serpent's Egg": {
+  "file": "img/unique-serpent-s-egg.png",
+  "src": "Serpent's Egg inventory icon.png"
+ },
+ "unique:Seven-League Step": null,
+ "unique:Shattered Moon": null,
+ "unique:Shiversting": null,
+ "unique:Siegebreaker": null,
+ "unique:Solerai's Radiance": null,
+ "unique:Sorrowshroud": null,
+ "unique:Spinehail": null,
+ "unique:Stalwart Ode": null,
+ "unique:Stone of Lazhwar": {
+  "file": "img/unique-stone-of-lazhwar.png",
+  "src": "Stone of Lazhwar inventory icon.png"
+ },
+ "unique:Surefooted Sigil": {
+  "file": "img/unique-surefooted-sigil.png",
+  "src": "Surefooted Sigil inventory icon.png"
+ },
+ "unique:Tangletongue": {
+  "file": "img/unique-tangletongue.png",
+  "src": "Tangletongue inventory icon.png"
+ },
+ "unique:The Adorned": {
+  "file": "img/unique-the-adorned.png",
+  "src": "The Adorned inventory icon.png"
+ },
+ "unique:The Auspex": {
+  "file": "img/unique-the-auspex.png",
+  "src": "The Auspex inventory icon.png"
+ },
+ "unique:The Belly of the Beast": null,
+ "unique:The Brass Dome": {
+  "file": "img/unique-the-brass-dome.png",
+  "src": "The Brass Dome inventory icon.png"
+ },
+ "unique:The Celestial Brace": null,
+ "unique:The Dancing Mirage": {
+  "file": "img/unique-the-dancing-mirage.png",
+  "src": "The Dancing Mirage inventory icon.png"
+ },
+ "unique:The Flame of Hope": null,
+ "unique:The Hallowed Monarch": null,
+ "unique:The Honoured Dead": null,
+ "unique:The Infinite Pursuit": {
+  "file": "img/unique-the-infinite-pursuit.png",
+  "src": "The Infinite Pursuit inventory icon.png"
+ },
+ "unique:The Knight-errant": {
+  "file": "img/unique-the-knight-errant.png",
+  "src": "The Knight-errant inventory icon.png"
+ },
+ "unique:The Last Lament": {
+  "file": "img/unique-the-last-lament.png",
+  "src": "The Last Lament inventory icon.png"
+ },
+ "unique:The Leviathan": null,
+ "unique:The Ordained": {
+  "file": "img/unique-the-ordained.png",
+  "src": "The Ordained inventory icon.png"
+ },
+ "unique:The River": null,
+ "unique:The Sands of Time": null,
+ "unique:The Sentry": {
+  "file": "img/unique-the-sentry.png",
+  "src": "The Sentry inventory icon.png"
+ },
+ "unique:The Taming": {
+  "file": "img/unique-the-taming.png",
+  "src": "The Taming inventory icon.png"
+ },
+ "unique:The Thaumic Draw": null,
+ "unique:The Unborn Lich": {
+  "file": "img/unique-the-unborn-lich.png",
+  "src": "The Unborn Lich inventory icon.png"
+ },
+ "unique:The Wanderer": null,
+ "unique:The Watcher in the Dark": null,
+ "unique:Thunderstep": {
+  "file": "img/unique-thunderstep.png",
+  "src": "Thunderstep inventory icon.png"
+ },
+ "unique:Tidebreaker": {
+  "file": "img/unique-tidebreaker.png",
+  "src": "Tidebreaker inventory icon.png"
+ },
+ "unique:Titanrot Cataphract": {
+  "file": "img/unique-titanrot-cataphract.png",
+  "src": "Titanrot Cataphract inventory icon.png"
+ },
+ "unique:Torchoak Step": null,
+ "unique:Trampletoe": {
+  "file": "img/unique-trampletoe.png",
+  "src": "Trampletoe inventory icon.png"
+ },
+ "unique:Treefingers": {
+  "file": "img/unique-treefingers.png",
+  "src": "Treefingers inventory icon.png"
+ },
+ "unique:Twisted Empyrean": {
+  "file": "img/unique-twisted-empyrean.png",
+  "src": "Twisted Empyrean inventory icon.png"
+ },
+ "unique:Umbilicus Immortalis": {
+  "file": "img/unique-umbilicus-immortalis.png",
+  "src": "Umbilicus Immortalis inventory icon.png"
+ },
+ "unique:Venopuncture": {
+  "file": "img/unique-venopuncture.png",
+  "src": "Venopuncture inventory icon.png"
+ },
+ "unique:Vile Communion": null,
+ "unique:Windripper": null,
+ "unique:Windscream": {
+  "file": "img/unique-windscream.png",
+  "src": "Windscream inventory icon.png"
+ },
+ "unique:Winter's Bite": {
+  "file": "img/unique-winter-s-bite.png",
+  "src": "Winter's Bite inventory icon.png"
+ },
+ "unique:Xoph's Blood": {
+  "file": "img/unique-xoph-s-blood.png",
+  "src": "Xoph's Blood inventory icon.png"
+ },
+ "unique:Zalatl's Ire": null,
+ "unique:Zerphi's Serape": {
+  "file": "img/unique-zerphi-s-serape.png",
+  "src": "Zerphi's Serape inventory icon.png"
+ }
+}

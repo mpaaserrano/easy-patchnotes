@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE2 1.0 Patch Notes: TL;DR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <h1>Path of Exile 2 <span>1.0.0 Full Release</span></h1>
+      <p class="sub">The patch notes, condensed and sorted. Every change gets a verdict.</p>
+    </div>
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="Search skills, uniques, mechanics…" autocomplete="off">
+      <div class="chips" id="chips">
+        <button data-f="all" class="on">All</button>
+        <button data-f="up"><span class="r r-p1"></span>Buffs</button>
+        <button data-f="down"><span class="r r-m1"></span>Nerfs</button>
+        <button data-f="mixed"><span class="r r-mx"></span>Mixed</button>
+        <button data-f="new"><span class="pill new">NEW</span></button>
+        <button data-f="x"><span class="pill x">REMOVED</span></button>
+      </div>
+      <label class="toggle"><input type="checkbox" id="orig"> Expand original text</label>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="side" id="side"></nav>
+  <main id="main">
+    <section class="sec" id="tldr">
+      <div class="sec-head"><h2>TL;DR</h2></div>
+      <div class="legend" id="legend"></div>
+      <ul class="tldr" id="tldr-list"></ul>
+      <div class="board" id="board"></div>
+    </section>
+    <div id="sections"></div>
+    <p class="empty" id="empty" hidden>Nothing matches. Try a different search or filter.</p>
+    <footer>
+      Ratings and summaries are an unofficial, opinionated read of the official 1.0.0 notes (including the 8 December updates). Open “original notes” on any entry for the exact wording.<br>
+      Icons from <a href="https://www.poe2wiki.net" target="_blank" rel="noopener">poe2wiki.net</a> (CC BY-NC-SA 3.0). Many brand-new 1.0 skills and items don't have wiki art yet.
+      Path of Exile is a trademark of Grinding Gear Games.
+    </footer>
+  </main>
+</div>
+<a href="#" class="totop" title="Back to top">↑</a>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
