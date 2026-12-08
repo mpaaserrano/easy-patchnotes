@@ -196,6 +196,10 @@ main { padding: 18px 0 60px; min-width: 0; }
 .card .wk { font-size: 12px; color: var(--muted); text-decoration: none; }
 .card .wk:hover { color: var(--gold); }
 .card .s { margin: 3px 0 0; color: #d9d1c1; line-height: 1.55; }
+/* one change per line (like item mods) */
+.ml { display: block; position: relative; padding-left: 12px; }
+.ml + .ml { margin-top: 2px; }
+.ml::before { content: ""; position: absolute; left: 1px; top: .62em; width: 4px; height: 4px; transform: rotate(45deg); background: var(--gold); opacity: .55; }
 details { margin-top: 5px; }
 details summary { cursor: pointer; font-size: 13px; color: var(--muted); list-style: none; display: inline-flex; gap: 4px; align-items: center; }
 details summary::-webkit-details-marker { display: none; }

@@ -411,13 +411,17 @@ def main():
         for e in s["entries"]:
             if e.get("s"):
                 e["s"] = nums.colorize(e["s"], e["r"])
+                if not e.get("asc"):  # one change per line, like item mods
+                    e["s"] = nums.one_per_line(e["s"])
             elif not e.get("title") and not e.get("tile") and e["r"] in nums.AUTO and e["r"] != "":
                 paras = list(e["text"])
                 if e.get("name") and paras[0].startswith(e["name"] + ":"):
                     paras[0] = paras[0][len(e["name"]) + 1:].strip()
                     e["rowname"] = True
                 e["rh"] = [nums.colorize_plain(p, e["r"]) for p in paras]
-    tldr = [[r, nums.colorize(t, r)] for r, t in ann.TLDR]
+            for node in (e.get("asc") or {}).get("nodes", []):
+                node["s"] = nums.one_per_line(node["s"])
+    tldr =[[r, nums.colorize(t, r)] for r, t in ann.TLDR]
 
     data = {"tldr": tldr, "sections": sections}
     (SITE / "data.js").write_text("window.PATCH = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")

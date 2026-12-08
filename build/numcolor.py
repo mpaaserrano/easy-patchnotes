@@ -74,3 +74,27 @@ def colorize(text, rating):
 def colorize_plain(text, rating):
     """For verbatim patch-note text: escape first, then colour."""
     return colorize(htmlmod.escape(text, quote=False), rating)
+
+
+_SPLIT = re.compile(r"(?<=[.!?])(?:</[a-z]+>)?\s+(?=(?:<[^>]+>)*[A-Z0-9+\-−(“'\"])")
+
+
+def one_per_line(html_text):
+    """Split a multi-sentence summary into one line per change (like item mods).
+    Splits after sentence-ending punctuation, never after 'e.g.' / 'i.e.'."""
+    if not html_text:
+        return html_text
+    parts, last = [], 0
+    for m in _SPLIT.finditer(html_text):
+        head = html_text[last:m.start()]
+        if re.search(r"\b(?:e\.g|i\.e|vs)\.(?:</[a-z]+>)?$", head):
+            continue
+        # keep any closing tag that sits between the period and the space with the sentence
+        close = re.match(r"(</[a-z]+>)?", html_text[m.start():]).group(0)
+        parts.append(head + close)
+        last = m.end()
+    parts.append(html_text[last:])
+    parts = [p.strip() for p in parts if p.strip()]
+    if len(parts) < 2:
+        return html_text
+    return "".join(f'<span class="ml">{p}</span>' for p in parts)
