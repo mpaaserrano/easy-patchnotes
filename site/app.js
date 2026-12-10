@@ -106,6 +106,7 @@
       if (parts[0].startsWith(pre)) parts[0] = parts[0].slice(pre.length).trim();
       lead = `<b class="${e.kind || ""}">${esc(e.name)}:</b> `;
     }
+    if (e.upd) lead += `${upd(e)} `;
     const ico = e.kind && e.name ? icon(e, "ico sm") : "";
     return `<div class="row entry${ico ? " hasico" : ""}" data-c="${cat(e.r)}" id="e-${e.id}"><div class="rc">${rating(e.r)}</div>
       ${ico}<div>${parts.map((t, i) => `<p>${i === 0 ? lead : ""}${t}</p>`).join("")}</div></div>`;
@@ -194,7 +195,7 @@
     for (const e of s.entries) {
       const el = document.getElementById("e-" + e.id);
       const hay = [e.name, e.title && strip(e.title), e.s && strip(e.s), e.group, ...e.text, e.asc && strip(JSON.stringify(e.asc))].filter(Boolean).join(" ").toLowerCase();
-      all.push({ el, c: cat(e.r), hay, upd: !!e.upd });
+      all.push({ el, c: cat(e.r), hay, upd: e.upd || "" });
     }
   }
   let filter = "all";
@@ -202,7 +203,7 @@
     const terms = $("#q").value.toLowerCase().split(/\s+/).filter(Boolean);
     let shown = 0;
     for (const it of all) {
-      const ok = (filter === "all" || (filter === "upd" ? it.upd : it.c === filter)) && terms.every((t) => it.hay.includes(t));
+      const ok = (filter === "all" || (filter.startsWith("upd:") ? it.upd === filter.slice(4) : it.c === filter)) && terms.every((t) => it.hay.includes(t));
       it.el.hidden = !ok;
       if (ok) shown++;
     }

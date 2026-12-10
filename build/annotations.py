@@ -995,3 +995,19 @@ A = {
 _DEC10 = {"tile": True, "upd": "Dec 10"}
 A.setdefault("uq_new", {}).update({"Ako's Answer": ("new", _DEC10), "Echo of Kalandra": ("new", _DEC10), "Silver Wolves Heirloom": ("new", _DEC10)})
 A.setdefault("sup_new", {}).update({"Sin's Lament": ("new", _DEC10), "Sand and Death": ("new", _DEC10)})
+
+# ---- 8 December update: badge every entry it touched
+def _badge(sec, key, when):
+    """Add an update badge to an entry, found by name or by its card title."""
+    notes = A[sec]
+    if key not in notes:
+        key = next(k for k, v in notes.items() if isinstance(v, tuple) and len(v) > 1 and v[1] == key)
+    spec = notes[key]
+    notes[key] = (spec,) + ({"upd": when},) if isinstance(spec, str) else tuple(spec) + ({"upd": when},)
+
+_DEC8 = {"tile": True, "upd": "Dec 8"}
+A.setdefault("uq_new", {}).update({"Benevolence": ("new", _DEC8), "Graveturn Bell": ("new", _DEC8), "Sable Edge": ("new", _DEC8), "Vile Communion": ("new", _DEC8)})
+for _sec, _key in [("uq_rework", "Aerisvane's Wings"), ("uq_rework", "The Dancing Mirage"), ("uq_rework", "Candlemaker"),
+                   ("asc", "Arc"), ("asc", "Snap"), ("asc", "Herald of the Dreamer"),
+                   ("occult", "Contagion"), ("bugs", "Supercharged Slam")]:
+    _badge(_sec, _key, "Dec 8")
