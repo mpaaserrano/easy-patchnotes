@@ -25,11 +25,13 @@
   "page": "https://poe2db.tw/us/Blade_of_Night",
   "src": "https://cdn.poe2db.tw/image/1.0.0/Blade_of_Night.webp"
  },
+ "skill:Blades of the Blackguard": null,
  "skill:Blood Rage": {
   "file": "img/db-skill-blood-rage.webp",
   "page": "https://poe2db.tw/us/Blood_Rage",
   "src": "https://cdn.poe2db.tw/image/1.0.0/Blood_Rage.webp"
  },
+ "skill:Blood of the Arena": null,
  "skill:Bloodied Blade": {
   "file": "img/db-skill-bloodied-blade.png",
   "page": "https://poe2db.tw/us/Bloodied_Blade",
@@ -62,6 +64,7 @@
   "page": "https://poe2db.tw/us/Concussive_Trap",
   "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/ConcussiveTrap.png?key=_P2YqlJsMEA6wF2QtJXMCw"
  },
+ "skill:Conduit of the Stormy Seas": null,
  "skill:Contingency Plan": {
   "file": "img/db-skill-contingency-plan.webp",
   "page": "https://poe2db.tw/us/Contingency_Plan",
@@ -128,6 +131,7 @@
   "page": "https://poe2db.tw/us/Fire_Trap",
   "src": "https://cdn.poe2db.tw/image/1.0.0/Fire_Trap.webp"
  },
+ "skill:Forge of the Molten One": null,
  "skill:Freezing Trap": {
   "file": "img/db-skill-freezing-trap.png",
   "page": "https://poe2db.tw/us/Freezing_Trap",
@@ -221,6 +225,7 @@
   "page": "https://poe2db.tw/us/Sand_Scour",
   "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/SandScour.png?key=3Lt49ZzMTpjPVUE7lctfkg"
  },
+ "skill:Sand of the Dunes": null,
  "skill:Sandblast": {
   "file": "img/db-skill-sandblast.webp",
   "page": "https://poe2db.tw/us/Sandblast",
@@ -271,6 +276,7 @@
   "page": "https://poe2db.tw/us/Summon_Squire",
   "src": "https://cdn.poe2db.tw/image/1.0.0/Summon_Squire.webp"
  },
+ "skill:Tempest of the Snowy Peaks": null,
  "skill:Vaal Standard": {
   "file": "img/db-skill-vaal-standard.webp",
   "page": "https://poe2db.tw/us/Vaal_Standard",
@@ -416,6 +422,7 @@
  "support:Reprieve": null,
  "support:Resilient Shades I": null,
  "support:Resilient Shades II": null,
+ "support:Sand and Death": null,
  "support:Sandstorm": null,
  "support:Searing Flame III": null,
  "support:Sevira's Devotion": null,
@@ -423,6 +430,7 @@
  "support:Sharpened Blades": null,
  "support:Shattering Parry": null,
  "support:Silas' Hunger": null,
+ "support:Sin's Lament": null,
  "support:Sitting Duck": {
   "file": "img/db-support-sitting-duck.webp",
   "page": "https://poe2db.tw/us/Sitting_Duck",
@@ -459,6 +467,11 @@
   "page": "https://poe2db.tw/us/Agnar",
   "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Agnar.png?key=rmaVQnoFeI3JNmkfHyVZAQ"
  },
+ "unique:Ako's Answer": {
+  "file": "img/db-unique-ako-s-answer.png",
+  "page": "https://poe2db.tw/us/Akos_Answer",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/AkosAnswer.png?key=rFy52vz6nq3x5mYdwTwI3Q"
+ },
  "unique:Ancestral Commander": null,
  "unique:Ashcaller": {
   "file": "img/db-unique-ashcaller.webp",
@@ -492,6 +505,7 @@
  },
  "unique:Dreadroar": null,
  "unique:Duskblight": null,
+ "unique:Echo of Kalandra": null,
  "unique:Edge of Confluence": null,
  "unique:Elysium": {
   "file": "img/db-unique-elysium.png",
@@ -561,12 +575,18 @@
   "page": "https://poe2db.tw/us/Siegebreaker",
   "src": "https://cdn.poe2db.tw/image/art/2ditems/belts/uniques/siegebreaker.webp"
  },
+ "unique:Silver Wolves Heirloom": null,
  "unique:Solerai's Radiance": null,
  "unique:Sorrowshroud": null,
  "unique:Spinehail": null,
  "unique:Stalwart Ode": null,
  "unique:The Belly of the Beast": null,
  "unique:The Celestial Brace": null,
+ "unique:The Fallen Formation": {
+  "file": "img/db-unique-the-fallen-formation.png",
+  "page": "https://poe2db.tw/us/The_Fallen_Formation",
+  "src": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheFallenFormation.png?key=uTBfVumpJjPKuU0CIPzL_w"
+ },
  "unique:The Flame of Hope": null,
  "unique:The Hallowed Monarch": null,
  "unique:The Honoured Dead": null,

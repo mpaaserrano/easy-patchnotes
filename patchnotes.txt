@@ -63,6 +63,16 @@ New Ascendancy: The Knight
 
 New Ascendancy: The Master at Arms
 
+
+
+
+
+
+
+
+
+
+
 Added over 20 One Hand Sword base item types
 
 Added over 20 Two Hand Sword base item types
@@ -210,6 +220,8 @@ New Unique item: Aegis Aurora.
 
 New Unique item: Agnar.
 
+New Unique item: Ako's Answer.
+
 New Unique item: Ancestral Commander.
 
 New Unique item: Ashcaller.
@@ -232,11 +244,11 @@ New Unique item: Daresso's Defiance.
 
 New Unique item: Death's Hand.
 
-New Unique item: Domhan's Despair.
-
 New Unique item: Dreadroar.
 
 New Unique item: Duskblight.
+
+New Unique item: Echo of Kalandra.
 
 New Unique item: Edge of Confluence.
 
@@ -261,8 +273,6 @@ New Unique item: Hand of Weeping Black.
 New Unique item: Hiltless.
 
 New Unique item: Hinekora's Will.
-
-New Unique item: Iter Exilium.
 
 New Unique item: Kaom's Roots.
 
@@ -297,6 +307,8 @@ New Unique item: Shattered Moon.
 New Unique item: Shiversting.
 
 New Unique item: Siegebreaker.
+
+New Unique item: Silver Wolves Heirloom.
 
 New Unique item: Solerai's Radiance.
 
@@ -594,6 +606,12 @@ It now grants the Radiance Skill, which ignites enemies in an area, and increase
 
 The Radiant Grief Runemastered Verisium Upgrade no longer grants 30-50% increased Ignite Magnitude. Existing items will not be affected by this change.
 
+Reworked Unique Item: Redblade Banner
+
+Now grants Redblade Ferocity when your Warcry counts at least 20 power. Redblade Ferocity is a buff that causes your Shield attacks to always Critically Hit, lasts 8 seconds, and cannot be refreshed while active.
+
+Now has 20-30% increased block chance (previously 10-15%).
+
 Reworked Unique item: Rondel of Fragility.
 
 Now grants 10% increased Skill Speed (previously 15-30%), 12-15% increased Critical Hit Chance (previously 20-30%), 20-30% increased Damage (previously 30-50%), and -10% to all Elemental Resistances (previously -30%).
@@ -633,6 +651,10 @@ Reworked Unique item: The Dancing Mirage.
 Has been renamed to Vow of Noama.
 
 Now grants the Dancing Mirages Skill, which lets you retrace your steps teleporting to your past location and gaining 10 Tailwind stacks. Existing Items will not be affected by this change.
+
+Reworked Unique Item: The Fallen Formation.
+
+Has been completely reworked and re-enabled. Existing items are unaffected.
 
 Reworked Unique Item: The Infinite Pursuit.
 
@@ -787,6 +809,12 @@ Now grants +10-20% All Elemental Resistances (previously +5-15%). Existing items
 Rebalanced Unique item: Ezomyte Peak.
 
 Now grants +100-160 to Stun Threshold, and 15-25% increased Area of Effect (previously 10-20%). A Divine Orb can be used on existing items to receive the new Area of Effect values.
+
+Rebalanced Unique item: Fairgraves' Curse
+
+Now has 200-300% increased Flammability Magnitude (previously 30-50%).
+
+Now has 75-100% increased Ignite Magnitude (previously 10-20%).
 
 Rebalanced Unique item: Foxshade.
 
@@ -1081,7 +1109,7 @@ Sundered Armour now grants an additional 25% increased Physical Damage taken (pr
 
 Impale is now easier to apply and has new options available on the Passive Skill Tree to further invest in it, but now has a default limit of 20 stacks (previously 60).
 
-Extracting Impale from a Poisoned target now causes an explosion, dealing unscalable secondary Physical Damage equal to the Impale's stored damage to the target and all other targets within 1.5 metres.
+Extracting Impale from a Poisoned target now causes an explosion, dealing unscalable secondary Physical Damage equal to 20% of the Impale's stored damage to the target and all other targets within 1.5 metres and inflicting Festering Wounds on all targets hit. Festering Wounds increases the effect of Poison on the target by 2% for 4 seconds, and can stack up to 20 times.
 
 Hits that can inflict Impale are now always prevented from extracting Impale. The Dreadfist Unique Gloves no longer have the Critical Hits cannot Extract Impale modifier, as that is now an automatic consequence of their Critical Hits inflict Impale modifier.
 
@@ -1357,6 +1385,10 @@ The Running Assault Ascendancy Passive Skill now grants 40% less Movement Speed 
 
 The Sustainable Practices Ascendancy Passive Skill now grants 60% of Evasion Rating also grants Elemental Damage reduction (previously 50%).
 
+Acidic Concoction: No longer Consumes poison to create an acidic burst. Instead, hitting a poisoned enemy transforms all poison on it into necrotic poison and refreshes its duration.
+
+Acidic Concoction: Now creates a Gas Cloud if at least one poisoned enemy is hit. The gas cloud deals 20% more damage and has 30% more area of effect per poison removed from the target with the most poisons.
+
 Shattering Concoction: Now has 90-281% Added Attack Damage effectiveness (previously 70-185%).
 
 Shattering Concoction: Now has 12% Critical Hit Chance (previously 11%).
@@ -1405,6 +1437,10 @@ Primal Bounty now interacts more favourably with the Olroth's Conviction Lineage
 The Spirit Walker had mixed up two aspects of the Goddess, but the Spirit set her straight. Updated the names on two Spirit Walker Ascendancy Passive Skills to The Catha's Guidance and The Mórrigan's Balance, to reflect this new wisdom.
 
 Ritualist
+The Wildwood Persistence Ascendancy Passive Skill now additionally grants immunity to Corrupted Blood and Elemental Damage also contributes to Bleeding Magnitude.
+
+The Mind Phylacteries Ascendancy Passive Skill now consumes 20% of maximum Mana to trigger Charms with insufficient charges (previously 25%).
+
 The Blood Boil skill granted by the Corrupted Lifeforce Ascendancy Passive Skill has been reworked. Applying Blood Boils now cause targets to take 0.2-0.3% of their Corrupted Blood as Physical Damage over 1 second per Blood Boil, and Blood Boil pops when targets die now inflict Corrupted Blood on surrounding enemies equal to 2% of the slain target's maximum Life.
 
 Blood Mage
@@ -1466,6 +1502,9 @@ The Kelari's Malediction Skill granted by the Kelari's Malediction Ascendancy Pa
 
 The Ruzhan's Trap Ascendancy Passive Skill and the Skill it grants have been renamed to "Ruzhan's Gambit".
 
+Stormweaver
+The Elemental Storm skill granted by the Tempest Caller Ascendancy Passive Skill now deals 20% more damage at all levels.
+
 Acolyte of Chayula
 Added a new Ascendancy Passive Skill, Order of the Keepers. This grants you a Companion, a Keeper of the Flame. The Keeper will use socketed Quarterstaff Attacks.
 
@@ -1499,6 +1538,8 @@ The Base Critical Hit Chance Modifier now grants up to +2% to Critical Hit Chanc
 The Area of Effect for Attacks Modifier now grants up to 22% increased Area of Effect for Attacks (previously 32%).
 
 The faster start of Energy Shield Recharge Modifier now grants up to 33% faster start of Energy Shield Recharge (previously 55%).
+
+The Fists of Stone version of Maligaro's Virtuosity now grants Critical Hit Chance for Attacks is 25-30% (previously 25-40%).
 
 Explicit and Implicit Modifiers that were per 1 Player level are now Per 2 Player Levels, for example +1 to Maximum Energy Shield Per 2 Player Levels.
 
@@ -1633,7 +1674,7 @@ Aftershocks of Molten Fissures (from skills such as Volcanic Fissure or Forge Ha
 
 The minimum time between Molten Fissure aftershocks is now 0.5 seconds (previously 0.2 seconds), and all skills which create Molten Fissures now deal 70% less damage with Aftershocks.
 
-Added a new Undead type to Minion Skills that are in the Undead monster category. They are currently as follows: Raise Zombie, Soul Crystal, Summon Skeleton Arsonist, Summon Skeleton Brute, Summon Skeleton Cleric, Summon Skeleton Frost Mage, Summon Skeleton Reaver, Summon Skeleton Sniper, Summon Spectre, Summon Skeleton Storm Mage, Summon Skeleton Warrior, and Unearth.
+Added a new Undead type to Minion Skills that are in the Undead monster category. They are currently as follows: Raise Zombie, Raging Spirits, Soul Crystal, Summon Skeleton Arsonist, Summon Skeleton Brute, Summon Skeleton Cleric, Summon Skeleton Frost Mage, Summon Skeleton Reaver, Summon Skeleton Sniper, Summon Spectre, Summon Skeleton Storm Mage, Summon Skeleton Warrior, and Unearth.
 
 Minion damage calculations have been standardised and unified, fixing a number of issues with Spectres and Tamed Beasts. Two of the bugs fixed have significant balance impacts:
 
@@ -1822,9 +1863,9 @@ New Skill: Soul Rend, available on a new base item Rending Staff. This skill rem
 
 Bind Spectre: The Spirit required to summon spectres has been reduced by up to 35% for monsters with lower life and damage, scaling to no change for monsters with very high life and damage.
 
-Bone Offering: The Explosion now correctly scales with Area modifiers.
+Bone Offering: The Explosion now inflicts 3 Impales and correctly scales with Area modifiers.
 
-Bone Offering: Shielded Minions absorb the first Hit dealing over 5% of their Maximum Life (previously 25%), with the goal of making it much easier to trigger the effect. Shielded Minions also now take 30% less Damage for 1 second after the shield is lost.
+Bone Offering: Shielded Minions absorb the first Hit dealing over 5% of their Maximum Life (previously 25%), with the goal of making it much easier to trigger the effect. The damage reduction now also lingers for 3 seconds after the shield is lost. Quality now grants +2 seconds to lingering damage reduction at 20% quality (previously 30% less damage taken for 1 second after shield lost).
 
 Contagion: Now spreads each Poison affecting the killed target to one enemy in range, rather than spreading each of them to all enemies. The poisons will each be spread to a different enemy if possible. Spreading behaviour for other Chaos damage over time debuffs is unchanged. Now has Inflicts 1-47 Decay per second at Gem levels 1 to 20.
 
@@ -1989,6 +2030,8 @@ Overwhelming Presence: Now causes Enemies in your Presence to have 18-24% less E
 
 Raging Spirits: Now available on the Witch page of the Spirit gemcutting menu instead of the Sorceress page.
 
+Ravenous Swarm: Swarms no longer have a duration. Now simply summons up to (3-5) Swarms at gem levels 4–20.
+
 Trail of Caltrops: Now creates 3 Caltrops when you Dodge or Use a Travel Skill (previously only when you Dodged)
 
 Wind Dancer: the Gale Force triggered attack no longer deals melee damage, regardless of the type of weapon you have equipped.
@@ -2022,6 +2065,8 @@ New Lineage Support: Sevira's Devotion.
 New Lineage Support: Sevira's Malice.
 
 New Lineage Support: Silas' Hunger.
+
+New Lineage Support: Sin's Lament.
 
 New Lineage Support: Solerai's Spite.
 
@@ -2140,6 +2185,8 @@ New Support: Reprieve.
 New Support: Resilient Shades I.
 
 New Support: Resilient Shades II.
+
+New Support: Sand and Death.
 
 New Support: Sandstorm.
 
@@ -2645,6 +2692,8 @@ Runes created by Aldur's Legacy can no longer be socketed into the same Unique i
 Added 7 new Aldur's Legacy Runes.
 
 Aldur's Legacy Runes are now Socket-Bound. Because of this change, Legacy Runes can no longer be socketed in the Martial Artist Runic Meridian Tattoos. Martial Artists can enter the /reclaimsocketboundtattooedrunes chat command to reclaim Legacy Runes that have been Tattooed.
+
+The Legacy of Lifesprig Rune now grants After spending 200 Mana your next plant skill will be Overgrown (previously +2 to Level of all Spell Skills).
 
 The Legacy of Bristleboar Rune no longer grants Gain 10 Rage when Critically Hit. It now provides Every Rage also grants 1 Life Regeneration per second.
 
@@ -3491,6 +3540,8 @@ Fixed a bug where the "Output Dialogue To Chat" setting wasn't being respected.
 
 Fixed a bug where the 2D icons above maps on the Endgame World Map did not darken when performing a search if they did not match the criteria.
 
+Fixed a bug where Revealed Weaknesses from effects such as the Amazon's Predatory Instinct Ascendancy Passive Skill could sometimes fail to properly display on monsters with many appendages.
+
 Bug Fixes — Microtransactions
 Fixed a bug preventing Skill Effects from being applied to skills that are socketed into meta gems or granted by items.
 
@@ -3540,40 +3591,86 @@ Fixed a bug where dropped items could replay their drop sounds if you walked awa
 We really hope you enjoy the Full Release of Path of Exile 2. Thank you for your continued support!
 
 Updated Patch Notes:
-Updates for 8th December:
+Updates for 8th December (NZT):
+
+Spoiler
+Show
+Updates for 10/12/26 (NZT):
 
 Spoiler
 Hide
 Unique Items
 
-New Unique item: Benevolence. (previously Keeper's Oblation)
+(NEW) New Unique item: Ako's Answer.
 
-New Unique item: Graveturn Bell. (previously Dead Ringer)
+New Unique item: Echo of Kalandra. (previously Iter Exilium)
 
-New Unique item: Sable Edge. (previously Rod of Enervation)
+New Unique item: Silver Wolves Heirloom. (previously Domhan's Despair)
 
-New Unique item: Vile Communion. (previously Feast of Entropy)
+(NEW) Reworked Unique Item: Redblade Banner
 
-Aerisvane's Wings: Has been renamed to Pledge of Absolution.
+Now grants Redblade Ferocity when your Warcry counts at least 20 power. Redblade Ferocity is a buff that causes your Shield attacks to always Critically Hit, lasts 8 seconds, and cannot be refreshed while active.
 
-Vow of Noama: Has been renamed to Vow of Noama.
+Now has 20-30% increased block chance (previously 10-15%).
 
-Added missing "Reworked Unique item: Candlemaker."
+(NEW) Reworked Unique Item: The Fallen Formation.
 
-Gemling Legionnaire
+Has been completely reworked and re-enabled. Existing items are unaffected.
 
-(NEW) Arc: Projectiles deal 2% more Damage with Hits for each remaining Chain (previously 3%).
+(NEW) Rebalanced Unique item: Fairgraves' Curse
 
-Snap: Now has 20% more Area of Effect (previously 100% increased Cooldown Recovery Rate).
+Now has 200-300% increased Flammability Magnitude (previously 30-50%).
 
-Acolyte of Chayula
+Now has 75-100% increased Ignite Magnitude (previously 10-20%).
 
-(NEW) Added a new Ascendancy Passive Skill, Herald of the Dreamer. This grants the Herald of Chayula Reservation Skill, which makes non-Herald Attack Hits inflict Decay, and creates explosions of Chaos Damage when Consuming Decay via Killing Blows on afflicted enemies. Also grants the Active Skill Dreamer's Wrath, which can be used to cause these Herald explosions on living targets that have Decay.
+Player Changes
 
-Occult Skill Changes 
+Extracting Impale from a Poisoned target now causes an explosion, dealing unscalable secondary Physical Damage equal to 20% of the Impale's stored damage to the target and all other targets within 1.5 metres and inflicting Festering Wounds on all targets hit. Festering Wounds increases the effect of Poison on the target by 2% for 4 seconds, and can stack up to 20 times.
 
-Contagion: Now spreads each Poison affecting the killed target to one enemy in range, rather than spreading each of them to all enemies. The poisons will each be spread to a different enemy if possible. Spreading behaviour for other Chaos damage over time debuffs is unchanged. Now has Inflicts 1-47 Decay per second at Gem levels 1 to 20.
+Pathfinder
 
-Bug Fixes — Skill Gems
+(NEW) Acidic Concoction: No longer Consumes poison to create an acidic burst. Instead, hitting a poisoned enemy transforms all poison on it into necrotic poison and refreshes its duration.
 
-(NEW) Fixed a bug where Supercharged Slam was gaining stages three times as fast as intended.
+(NEW) Acidic Concoction: Now creates a Gas Cloud if at least one poisoned enemy is hit. The gas cloud deals 20% more damage and has 30% more area of effect per poison removed from the target with the most poisons.
+
+Ritualist
+
+(NEW) The Wildwood Persistence Ascendancy Passive Skill now additionally grants immunity to Corrupted Blood and Elemental Damage also contributes to Bleeding Magnitude.
+
+(New) The Mind Phylacteries Ascendancy Passive Skill now consumes 20% of maximum Mana to trigger Charms with insufficient charges (previously 25%).
+
+Stormweaver
+
+(NEW) The Elemental Storm skill granted by the Tempest Caller Ascendancy Passive Skill now deals 20% more damage at all levels.
+
+Martial Artist
+
+(NEW) The Fists of Stone version of Maligaro's Virtuosity now grants Critical Hit Chance for Attacks is 25-30% (previously 25-40%).
+
+Skill Changes
+
+Added a new Undead type to Minion Skills that are in the Undead monster category. They are currently as follows: Raise Zombie, Raging Spirits, Soul Crystal, Summon Skeleton Arsonist, Summon Skeleton Brute, Summon Skeleton Cleric, Summon Skeleton Frost Mage, Summon Skeleton Reaver, Summon Skeleton Sniper, Summon Spectre, Summon Skeleton Storm Mage, Summon Skeleton Warrior, and Unearth.
+
+Occult Skill Changes
+
+Bone Offering: The Explosion now inflicts 3 Impales and correctly scales with Area modifiers.
+
+Bone Offering: Shielded Minions absorb the first Hit dealing over 5% of their Maximum Life (previously 25%), with the goal of making it much easier to trigger the effect. The damage reduction now also lingers for 3 seconds after the shield is lost. Quality now grants +2 seconds to lingering damage reduction at 20% quality (previously 30% less damage taken for 1 second after shield lost).
+
+Spirit Skill Changes
+
+(NEW) Ravenous Swarm: Swarms no longer have a duration. Now simply summons up to (3-5) Swarms at gem levels 4–20.
+
+Support Gem Changes
+
+(NEW) New Lineage Support: Sin's Lament.
+
+(NEW) New Support: Sand and Death.
+
+Item Changes 
+
+(NEW) The Legacy of Lifesprig Rune now grants After spending 200 Mana your next plant skill will be Overgrown (previously +2 to Level of all Spell Skills).
+
+Bug Fixes — User Interface 
+
+(NEW) Fixed a bug where Revealed Weaknesses from effects such as the Amazon's Predatory Instinct Ascendancy Passive Skill could sometimes fail to properly display on monsters with many appendages.

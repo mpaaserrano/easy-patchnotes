@@ -63,7 +63,7 @@ FIX = {
 ("mace", "Infernal Cry"): "Combust now deals attack damage based on your weapon, 61–181% (gem 3–20), instead of base fire damage.",
 # ---------------------------------------------------------------- occult
 ("occult", "Essence Drain"): "Chaos DPS 19.3–443.5 → {r:16.5}–{g:454.8} (gem 3–20): slightly weaker early, stronger late, and much stronger at gem 30 (1,955.8 → {g:2,368.1}). Applies Decay.",
-("occult", "Bone Offering"): "The shield breaks on any hit over {g:5%} of the minion's max Life (was 25%), then the minion takes {g:30%} less damage for {g:1s}. The explosion now scales with AoE.",
+("occult", "Bone Offering"): ("The shield now breaks on any hit over {g:5%} of the minion's max Life (was 25%), and its damage reduction now lingers for {g:3s} after the shield breaks (was 30% less damage taken for 1s). Quality: {g:+2s} of lingering reduction at 20%. The explosion now inflicts {g:3} Impales and scales with AoE."),
 ("occult", "Contagion"): "Each poison spreads to one enemy (preferring different ones) instead of to every enemy. Other chaos DoTs spread as before. Inflicts {g:1–47} Decay per second (gem 1–20).",
 ("occult", "Enfeeble"): "Duration 6.2–7.4s → 8–9s (gem 3–20).",
 ("occult", "Vulnerability"): "Duration 6.4–7.4s → 8.4–9s (gem 7–20).",

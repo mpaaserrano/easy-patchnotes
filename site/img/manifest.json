@@ -1,4 +1,8 @@
 {
+ "skill:Acidic Concoction": {
+  "file": "img/skill-acidic-concoction.png",
+  "src": "Acidic Concoction skill icon.png"
+ },
  "skill:Alchemist's Boon": {
   "file": "img/skill-alchemist-s-boon.png",
   "src": "Alchemist's Boon skill icon.png"
@@ -1539,6 +1543,7 @@
   "file": "img/support-rising-tempest.png",
   "src": "Rising Tempest inventory icon.png"
  },
+ "support:Sand and Death": null,
  "support:Sandstorm": null,
  "support:Searing Flame I": {
   "file": "img/support-searing-flame-i.png",
@@ -1562,6 +1567,7 @@
  "support:Sharpened Blades": null,
  "support:Shattering Parry": null,
  "support:Silas' Hunger": null,
+ "support:Sin's Lament": null,
  "support:Sitting Duck": null,
  "support:Skitterbots": null,
  "support:Skittering Stone I": {
@@ -1730,6 +1736,7 @@
   "src": "Aerisvane's Wings inventory icon.png"
  },
  "unique:Agnar": null,
+ "unique:Ako's Answer": null,
  "unique:Alpha's Howl": {
   "file": "img/unique-alpha-s-howl.png",
   "src": "Alpha's Howl inventory icon.png"
@@ -1839,6 +1846,7 @@
   "file": "img/unique-dustbloom.png",
   "src": "Dustbloom inventory icon.png"
  },
+ "unique:Echo of Kalandra": null,
  "unique:Edge of Confluence": null,
  "unique:Edyrn's Tusks": {
   "file": "img/unique-edyrn-s-tusks.png",
@@ -1858,6 +1866,10 @@
  "unique:Ezomyte Peak": {
   "file": "img/unique-ezomyte-peak.png",
   "src": "Ezomyte Peak inventory icon.png"
+ },
+ "unique:Fairgraves' Curse": {
+  "file": "img/unique-fairgraves-curse.png",
+  "src": "Fairgraves' Curse inventory icon.png"
  },
  "unique:Fellflight": null,
  "unique:Fidelio": null,
@@ -2038,6 +2050,10 @@
   "file": "img/unique-redbeak.png",
   "src": "Redbeak inventory icon.png"
  },
+ "unique:Redblade Banner": {
+  "file": "img/unique-redblade-banner.png",
+  "src": "Redblade Banner inventory icon.png"
+ },
  "unique:Redemption": {
   "file": "img/unique-redemption.png",
   "src": "Redemption inventory icon.png"
@@ -2084,6 +2100,7 @@
  "unique:Shattered Moon": null,
  "unique:Shiversting": null,
  "unique:Siegebreaker": null,
+ "unique:Silver Wolves Heirloom": null,
  "unique:Solerai's Radiance": null,
  "unique:Sorrowshroud": null,
  "unique:Spinehail": null,
@@ -2118,6 +2135,7 @@
   "file": "img/unique-the-dancing-mirage.png",
   "src": "The Dancing Mirage inventory icon.png"
  },
+ "unique:The Fallen Formation": null,
  "unique:The Flame of Hope": null,
  "unique:The Hallowed Monarch": null,
  "unique:The Honoured Dead": null,

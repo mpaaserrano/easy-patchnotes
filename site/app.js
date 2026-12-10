@@ -44,6 +44,7 @@
   };
   const orig = (e) =>
     `<details><summary>original notes</summary><div class="orig">${e.text.map((t) => `<p>${esc(t)}</p>`).join("")}</div></details>`;
+  const upd = (e) => (e.upd ? `<span class="pill upd" title="Changed in the ${e.upd} patch-note update">${e.upd}</span>` : "");
   const wiki = (e) => (e.wiki ? `<a class="wk" href="${e.wiki}" target="_blank" rel="noopener">${e.wikiname || "wiki"} ↗</a>` : "");
 
   // ---- ascendancy trees (transcribed from the official reveal images)
@@ -75,7 +76,7 @@
     <article class="card entry asc noicon" data-c="new" id="e-${e.id}">
       <div class="rc">${rating(e.r)}</div>
       <div class="bd">
-        <div class="hd"><h4>${e.title}</h4><span class="wk">${e.asc.nodes.length} notable nodes</span></div>
+        <div class="hd"><h4>${e.title}</h4><span class="wk">${e.asc.notables || e.asc.nodes.length} notable nodes</span></div>
         <p class="s">${e.s}</p>
         ${e.asc.images.length ? `<div class="asc-imgs">${e.asc.images.map((im, i) =>
           `<a href="${im}.jpg" target="_blank" rel="noopener" title="Open full-size tree (part ${i + 1})"><img src="${im}-thumb.jpg" alt="${esc(e.asc.name)} tree part ${i + 1}" loading="lazy"><span>Full tree · part ${i + 1} ↗</span></a>`).join("")}</div>` : ""}
@@ -88,7 +89,7 @@
       <div class="rc">${rating(e.r)}</div>
       ${e.kind ? icon(e) : ""}
       <div class="bd">
-        <div class="hd"><h4 class="${e.kind || ""}">${e.title || esc(e.name)}</h4>${wiki(e)}</div>
+        <div class="hd"><h4 class="${e.kind || ""}">${e.title || esc(e.name)}</h4>${upd(e)}${wiki(e)}</div>
         ${e.s ? `<p class="s">${e.s}</p>` : ""}
         ${orig(e)}
       </div>
@@ -112,7 +113,7 @@
 
   const tile = (e) =>
     `<a class="tile entry${e.r === "x" ? " gone" : ""}" data-c="${cat(e.r)}" id="e-${e.id}" ${e.wiki ? `href="${e.wiki}" target="_blank" rel="noopener"` : ""} title="${esc(e.name)}">
-      ${icon(e)}<span class="nm ${e.kind || ""}">${esc(e.name)}</span></a>`;
+      ${icon(e)}<span class="nm ${e.kind || ""}">${esc(e.name)}${e.upd ? ` ${upd(e)}` : ""}</span></a>`;
 
   const display = (e) => (e.tile || e.gone ? "tile" : e.s || e.title ? "card" : "row");
   const WRAP = { tile: "tiles", card: "list", row: "rows" };
@@ -193,7 +194,7 @@
     for (const e of s.entries) {
       const el = document.getElementById("e-" + e.id);
       const hay = [e.name, e.title && strip(e.title), e.s && strip(e.s), e.group, ...e.text, e.asc && strip(JSON.stringify(e.asc))].filter(Boolean).join(" ").toLowerCase();
-      all.push({ el, c: cat(e.r), hay });
+      all.push({ el, c: cat(e.r), hay, upd: !!e.upd });
     }
   }
   let filter = "all";
@@ -201,7 +202,7 @@
     const terms = $("#q").value.toLowerCase().split(/\s+/).filter(Boolean);
     let shown = 0;
     for (const it of all) {
-      const ok = (filter === "all" || it.c === filter) && terms.every((t) => it.hay.includes(t));
+      const ok = (filter === "all" || (filter === "upd" ? it.upd : it.c === filter)) && terms.every((t) => it.hay.includes(t));
       it.el.hidden = !ok;
       if (ok) shown++;
     }
