@@ -3882,6 +3882,8 @@ Bug Fixes — User Interface
 
 Updates for 11/12/26 (NZT):
 
+Unique Items
+
 (NEW) Rebalanced Unique item: Original Sin.
 
 Now has Chaos Resistance of Enemies in your Presence is 0. Existing items are unaffected by this change.
@@ -4129,3 +4131,15 @@ Bug Fixes — Items
 Bug Fixes — User Interface
 
 (NEW) Fixed a bug where the displayed damage estimates for skills did not take into account non-numerical modifiers to effective critical hit chance (such as lucky, bifurcate, or cannot critically hit).
+
+Restored Patch Notes
+
+These were removed in error
+
+Staff modifiers can now grant up to +4 levels to all Spell Gems (previously +6), and these modifiers are now prefixes instead of suffixes.
+
+Staff modifiers can now grant up to +5 levels to specific Spell Gem tags (previously +7), and these modifiers are now prefixes instead of suffixes.
+
+Wand modifiers can now grant up to +3 levels to all Spell Gems (previously +4), and these modifiers are now prefixes instead of suffixes.
+
+Wand modifiers can now grant up to +4 levels to specific Spell Gem tags (previously +5), and these modifiers are now prefixes instead of suffixes.
