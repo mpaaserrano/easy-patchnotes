@@ -59,3 +59,32 @@ USE = {
     ("player", 1170): "companion",
     ("player", 1172): "hazard",
 }
+
+# ---- 11 December update: representative item/passive icons for the summary cards
+# ("wiki:<file name>" is resolved to the poe2wiki image URL by the build)
+ICONS.update({
+    "dance-with-death": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/DancewithDeathKeystone.webp",
+    "crossbow-bombard": "wiki:Bombard Crossbow inventory icon.png",
+    "staff-ashen": "wiki:Ashen Staff inventory icon.png",
+    "focus-twig": "wiki:Twig Focus inventory icon.png",
+    "wand-attuned": "wiki:Attuned Wand inventory icon.png",
+    "spear-forked": "wiki:Forked Spear inventory icon.png",
+    "qstaff-crescent": "wiki:Crescent Quarterstaff inventory icon.png",
+    "bow-tribal": "wiki:Tribal Bow inventory icon.png",
+    "crossbow-dyad": "wiki:Dyad Crossbow inventory icon.png",
+    "crossbow-alloy": "wiki:Alloy Crossbow inventory icon.png",
+    "spear-helix": "wiki:Helix Spear inventory icon.png",
+})
+USE.update({
+    ("passive", 1612): "dance-with-death",
+    ("crossbow", 1753): "crossbow-bombard",
+    ("items", 2702): "staff-ashen",
+    ("items", 2714): "focus-twig",
+    ("items", 2718): "wand-attuned",
+    ("items", 2934): "spear-forked",
+    ("items", 2992): "qstaff-crescent",
+    ("items", 2998): "bow-tribal",
+    ("items", 3012): "crossbow-dyad",
+    ("items", 3026): "crossbow-alloy",
+    ("items", 3072): "spear-helix",
+})

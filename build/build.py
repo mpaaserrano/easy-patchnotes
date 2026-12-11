@@ -335,6 +335,8 @@ def main():
             if not key:
                 continue
             url = mechicons.ICONS[key]
+            if url.startswith("wiki:"):
+                url = wiki_url(url[5:])
             out = IMG / f"mech-{key}{Path(url).suffix}"
             if not out.exists() and fetch:
                 try:

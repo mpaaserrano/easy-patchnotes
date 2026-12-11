@@ -1543,6 +1543,10 @@
   "file": "img/support-rising-tempest.png",
   "src": "Rising Tempest inventory icon.png"
  },
+ "support:Rupture": {
+  "file": "img/support-rupture.png",
+  "src": "Rupture inventory icon.png"
+ },
  "support:Sand and Death": null,
  "support:Sandstorm": null,
  "support:Searing Flame I": {
@@ -2018,6 +2022,10 @@
   "file": "img/unique-olroth-s-resolve.png",
   "src": "Olroth's Resolve inventory icon.png"
  },
+ "unique:Original Sin": {
+  "file": "img/unique-original-sin.png",
+  "src": "Original Sin inventory icon.png"
+ },
  "unique:Oro's Sacrifice": null,
  "unique:Palm of the Dreamer": {
   "file": "img/unique-palm-of-the-dreamer.png",
@@ -2108,6 +2116,10 @@
  "unique:Stone of Lazhwar": {
   "file": "img/unique-stone-of-lazhwar.png",
   "src": "Stone of Lazhwar inventory icon.png"
+ },
+ "unique:Sunsplinter": {
+  "file": "img/unique-sunsplinter.png",
+  "src": "Sunsplinter inventory icon.png"
  },
  "unique:Surefooted Sigil": {
   "file": "img/unique-surefooted-sigil.png",
